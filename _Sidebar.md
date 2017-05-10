@@ -11,7 +11,6 @@
 - [Service Container]()
 
 # Basics
-- [Introduction]()
 
 ### Http
 - [Assets]()
@@ -21,7 +20,7 @@
 - [Navigations]()
 - [Actions]()
 - [Filters]()
-- [Supports]()
+- [Adding Theme Supports]()
 - [Thumbnails]()
 - [Sidebars]()
 - [Widgets]()

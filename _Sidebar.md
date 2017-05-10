@@ -1,23 +1,20 @@
-### Getting Started
+# Getting Started
 - [Installation]()
 - [Configuration]()
 - [Development]()
 
-### Architecture
+# Architecture
 - [Directory Structure]()
 - [Config]()
 - [Template]()
 - [Autoloader]()
 - [Service Container]()
 
-### Basics
-- [Introduction]()
-
-#### Http
+# Http
 - [Assets]()
 - [Ajaxes]()
 
-#### Setup
+# Setup
 - [Navs]()
 - [Actions]()
 - [Filters]()
@@ -27,9 +24,9 @@
 - [Widgets]()
 - [Shortcodes]()
 
-#### Structure
+# Structure
 - [Post types]()
 - [Taxonomies]()
 
-### Extending
+# Extending
 - [ACF]()

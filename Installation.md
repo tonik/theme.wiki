@@ -44,7 +44,7 @@ $ npm install
 
 Starter registers and enqueues theme's main stylesheet by default. We need to compile it before moving on.
 
-> More detailed documentation about managing and building theme assets you will find in [Development](https://github.com/tonik/tonik/wiki/Development) documentation.
+> More detailed instructions about managing and building theme assets you will find in [Development](https://github.com/tonik/tonik/wiki/Development) documentation.
 
 ```bash
 # Compile theme front-end assets.

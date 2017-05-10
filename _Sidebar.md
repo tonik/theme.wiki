@@ -10,11 +10,13 @@
 - [Autoloader]()
 - [Service Container]()
 
-# Http
+# Basics
+
+### Http
 - [Assets]()
 - [Ajaxes]()
 
-# Setup
+### Setup
 - [Navs]()
 - [Actions]()
 - [Filters]()
@@ -24,7 +26,7 @@
 - [Widgets]()
 - [Shortcodes]()
 
-# Structure
+### Structure
 - [Post types]()
 - [Taxonomies]()
 

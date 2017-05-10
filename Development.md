@@ -1,10 +1,5 @@
 ## Development
 
-```bash
-# Run setup wizard.
-$ vendor/bin/tonik
-```
-
 ### Building a Theme
 
 Theme uses [Webpack](https://webpack.js.org/) to compile and optimize its scripts, stylesheets and assets.

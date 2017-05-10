@@ -22,3 +22,7 @@ Make sure you have all these dependences installed before moving on:
 - PHP >= 5.6
 - [Composer](https://getcomposer.org)
 - [Node.js](https://nodejs.org)
+
+### Required dependences
+
+- [tonik/gin](https://github.com/tonik/gin)

@@ -14,11 +14,11 @@
 - [Introduction]()
 
 ### Http
-- [Assets]()
-- [Ajaxes]()
+- [Enqueue Assets]()
+- [Registering Ajaxes]()
 
 ### Setup
-- [Navs]()
+- [Navigations]()
 - [Actions]()
 - [Filters]()
 - [Supports]()
@@ -28,7 +28,7 @@
 - [Shortcodes]()
 
 ### Structure
-- [Post types]()
+- [Post Types]()
 - [Taxonomies]()
 
 # Extending

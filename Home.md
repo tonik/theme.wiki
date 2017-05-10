@@ -26,3 +26,17 @@ Make sure you have all these dependences installed before moving on:
 ### Required dependences
 
 - [tonik/gin](https://github.com/tonik/gin)
+
+## Contributing
+
+Great that you are considering supporting the project. You have a lot of ways to help us grow. We appreciate all contributions, even the smallest.
+
+- Report an issue
+- Propose a feature
+- Send a pull request
+- Star project on the [GitHub](https://github.com/tonik/tonik)
+- Tell about project around your community
+
+## License
+
+The Tonik Starter Theme is licensed under the [MIT license](http://opensource.org/licenses/MIT).

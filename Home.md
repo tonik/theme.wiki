@@ -23,10 +23,6 @@ Make sure you have all these dependences installed before moving on:
 - [Composer](https://getcomposer.org)
 - [Node.js](https://nodejs.org)
 
-### Required dependences
-
-- [tonik/gin](https://github.com/tonik/gin)
-
 ## Contributing
 
 Great that you are considering supporting the project. You have a lot of ways to help us grow. We appreciate all contributions, even the smallest.

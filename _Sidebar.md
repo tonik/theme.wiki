@@ -14,8 +14,8 @@
 - [Introduction]()
 
 ### Http
-- [Enqueue Assets]()
-- [Registering Ajaxes]()
+- [Assets]()
+- [Ajaxes]()
 
 ### Setup
 - [Navigations]()

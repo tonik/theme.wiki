@@ -14,6 +14,7 @@
 
 # Basics
 - [Helper functions]()
+- [Handling translations]()
 
 ### Http
 - [Registering stylesheets and scripts]()

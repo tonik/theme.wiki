@@ -12,6 +12,9 @@
 - [Service Container]()
 
 # Basics
+
+- [Helper functions]()
+
 ### Http
 - [Registering stylesheets and scripts]()
 - [Defining ajax responses]()

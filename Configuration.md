@@ -36,3 +36,5 @@ Configuration for theme structure paths, files to autoload and other settings of
 #### `config/app.json`
 
 This configuration file is used by theme builder during the build process. Defines a list of front-end assets used by a theme. Also, setups build and development settings.
+
+> Complete guide about handling theme assets you will find in [Registering stylesheet and scripts]() documentation.

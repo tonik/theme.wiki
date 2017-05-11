@@ -8,6 +8,17 @@ Starter uses placeholder strings for various theme details and information (like
 - `{{ theme.author.url }}` - Website of theme author.
 - `{{ theme.textdomain }}` - Theme textdomain string for gettext localization.
 
+## Initiating with CLI
+
+Starter comes with simple CLI and `tonik` command, which allows you to easily fill these theme details and information. Simply call `vendor/bin/tonik` command in the theme root directory. A setup wizard will guide you through the entire process.
+
+> Take a note that path to CLI file may be different if you have specified custom `vendor` folder localization in `composer.json` file.
+
+```bash
+# Run setup wizard.
+$ vendor/bin/tonik
+```
+
 ## Configuration Files
 
 All of the configuration settings of a theme are stored in the `config/` directory and main `style.css` file. 
@@ -25,14 +36,3 @@ Configuration for theme structure paths, files to autoload and other settings of
 #### `config/app.json`
 
 This configuration file is used by theme builder during the build process. Defines a list of front-end assets used by a theme. Also, setups build and development settings.
-
-## Initiating with CLI
-
-Starter comes with simple CLI and `tonik` command, which allows you to easily fill these theme details and information. Simply call `vendor/bin/tonik` command in the theme root directory. A setup wizard will guide you through the entire process.
-
-> Take a note that path to CLI file may be different if you have specified custom `vendor` folder localization in `composer.json` file.
-
-```bash
-# Run setup wizard.
-$ vendor/bin/tonik
-```

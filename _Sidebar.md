@@ -4,6 +4,7 @@
 - [Development](//github.com/tonik/tonik/wiki/Development)
 
 # Architecture
+- [CLI]()
 - [Directory Structure]()
 - [Asset]()
 - [Config]()

@@ -26,7 +26,7 @@ $ git clone git@github.com:tonik/tonik.git <theme-name>
 
 ## Resolving Theme Dependences
 
-To property bootstrap a theme you have to fetch some required dependencies.
+To property bootstrap a theme you have to fetch some required dependencies and compile its assets.
 
 > More detailed instructions about managing and building a theme you will find in [Development](https://github.com/tonik/tonik/wiki/Development) documentation.
 

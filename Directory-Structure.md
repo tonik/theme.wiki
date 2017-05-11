@@ -1,3 +1,11 @@
+## Stylesheets
+
+## Scripts
+
+## Fonts
+
+## Images
+
 ## Directories and Files Structure
 
 This starter theme introduces "easy to follow" folder structure, which enforces to divide your theme logic into separate files.

@@ -6,6 +6,20 @@ All of the configuration settings of a theme are stored in the `config/` directo
 
 Standard theme stylesheet file. Defines all displayed details about the theme. Refer to [Codex](https://codex.wordpress.org/Theme_Development#Theme_Stylesheet) for more comprehensive information.
 
+```css
+/*
+Theme Name: {{ theme.name }}
+Theme URI: {{ theme.url }}
+Description: {{ theme.description }}
+Version: {{ theme.version }}
+Author: {{ theme.author }}
+Author URI: {{ theme.author.url }}
+Text Domain: {{ theme.textdomain }}
+License: GPLv2 License
+License URI: https://wordpress.org/about/gpl/
+*/
+```
+
 #### `config/app.php`
 
 Each option has a short description to let you know about the usage.

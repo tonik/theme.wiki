@@ -21,13 +21,13 @@
 
 ### Setup
 - [Adding menus and navigations]()
-- [Actions]()
-- [Filters]()
+- [Theme Actions]()
+- [Theme Filters]()
 - [Adding theme supports]()
 - [Adding thumbnails sizes]()
-- [Sidebars]()
-- [Widgets]()
-- [Shortcodes]()
+- [Registering Sidebars]()
+- [Creating Widgets]()
+- [Adding Shortcodes]()
 
 ### Structure
 - [Registering cutom post types]()

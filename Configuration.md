@@ -1,3 +1,13 @@
+Starter uses placeholder strings for various theme details and information (like name, description and project textdomain), so you can simply find and replace it with your editor. Here a list of all used placeholders with descriptions:
+
+- `{{ theme.name }}` - Theme name.
+- `{{ theme.url }}` - URL to the theme.
+- `{{ theme.description }}` - Theme short description.
+- `{{ theme.version }}` - Theme version number.
+- `{{ theme.author }}` - Theme author name.
+- `{{ theme.author.url }}` - Website of theme author.
+- `{{ theme.textdomain }}` - Theme textdomain string for gettext localization.
+
 ## Configuration Files
 
 All of the configuration settings of a theme are stored in the `config/` directory and main `style.css` file. 
@@ -30,17 +40,7 @@ Each option has a short description to let you know about the usage.
 
 This configuration file is used by theme builder during the build process. Defines a list of front-end assets used by a theme. Also, setups build and development settings.
 
-## Theme Details
-
-Starter uses placeholder strings for various theme details and information (like name, description and project textdomain), so you can simply find and replace it with your editor. Here a list of all used placeholders with descriptions:
-
-- `{{ theme.name }}` - Theme name.
-- `{{ theme.url }}` - URL to the theme.
-- `{{ theme.description }}` - Theme short description.
-- `{{ theme.version }}` - Theme version number.
-- `{{ theme.author }}` - Theme author name.
-- `{{ theme.author.url }}` - Website of theme author.
-- `{{ theme.textdomain }}` - Theme textdomain string for gettext localization.
+## Theme Details with CLI
 
 Starter comes with simple CLI and `tonik` command, which allows you to easily fill these theme details and information. Simply call `vendor/bin/tonik` command in the theme root directory. A setup wizard will guide you through the entire process.
 

@@ -19,18 +19,18 @@
 - [Defining ajax responses]()
 
 ### Setup
-- [Navigations]()
+- [Adding menus and navigations]()
 - [Actions]()
 - [Filters]()
-- [Theme Supports]()
-- [Thumbnails Sizes]()
+- [Adding theme supports]()
+- [Adding thumbnails sizes]()
 - [Sidebars]()
 - [Widgets]()
 - [Shortcodes]()
 
 ### Structure
-- [Registering Cutom Post Types]()
-- [Registering Cutom Taxonomies]()
+- [Registering cutom post types]()
+- [Registering cutom taxonomies]()
 
 # Extending
 - [Integrating Advanced Custom Fields]()

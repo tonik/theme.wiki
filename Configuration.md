@@ -32,7 +32,7 @@ License URI: https://wordpress.org/about/gpl/
 
 #### `config/app.php`
 
-Each option has a short description to let you know about the usage.
+Configuration for theme structure paths, files to autoload and other settings of core functionalities. Each option has a short description to let you know about the usage.
 
 > You may easily access these configuration values using the global `config` helper function. Read about this in [Config]() documentation.
 
@@ -40,7 +40,7 @@ Each option has a short description to let you know about the usage.
 
 This configuration file is used by theme builder during the build process. Defines a list of front-end assets used by a theme. Also, setups build and development settings.
 
-## Theme Details with CLI
+## Initiating with CLI
 
 Starter comes with simple CLI and `tonik` command, which allows you to easily fill these theme details and information. Simply call `vendor/bin/tonik` command in the theme root directory. A setup wizard will guide you through the entire process.
 

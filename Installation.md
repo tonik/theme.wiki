@@ -26,34 +26,34 @@ $ git clone git@github.com:tonik/tonik.git <theme-name>
 
 ## Resolving Theme Dependences
 
-Install back-end dependencies and generate an autoloading file.
+To property bootstrap a theme you have to fetch some required dependencies.
+
+> More detailed instructions about managing and building a theme you will find in [Development](https://github.com/tonik/tonik/wiki/Development) documentation.
+
+#### 1. Install back-end dependencies and generate an autoloading file.
 
 ```bash
 # Install composer dependencies.
 $ composer install -o
 ```
 
-Install front-end dependencies and builder.
+#### 2. Install front-end dependencies and builder.
 
 ```bash
 # Install node dependencies.
 $ npm install
 ```
 
-## Compiling Theme Assets
-
-Starter registers and enqueues theme's main stylesheet by default. We need to compile it before moving on.
-
-> More detailed instructions about managing and building theme assets you will find in [Development](https://github.com/tonik/tonik/wiki/Development) documentation.
+#### 3. Build a Theme
 
 ```bash
-# Compile theme front-end assets.
+# Build a theme for development.
 $ npm run dev
 ```
 
 ## Activate Theme
 
-Now, you are ready to bootstrap your newly created theme. Go to the WordPress admin panel and activate the theme on `Appearance > Themes` page. Familiar with WP-CLI? Use `theme activate` command.
+Now, you are ready to turn on your newly created theme. Go to the WordPress admin panel and activate the theme on `Appearance > Themes` page. Familiar with WP-CLI? Use `theme activate` command.
 
 ```bash
 # Activate newly created theme.

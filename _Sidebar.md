@@ -12,7 +12,6 @@
 - [Service Container]()
 
 # Basics
-
 - [Helper functions]()
 
 ### Http
@@ -30,8 +29,8 @@
 - [Shortcodes]()
 
 ### Structure
-- [Post Types]()
-- [Taxonomies]()
+- [Registering Cutom Post Types]()
+- [Registering Cutom Taxonomies]()
 
 # Extending
-- [ACF]()
+- [Integrating Advanced Custom Fields]()

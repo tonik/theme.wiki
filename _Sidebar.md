@@ -14,7 +14,7 @@
 # Basics
 ### Http
 - [Registering stylesheets and scripts]()
-- [Defining ajaxes responses]()
+- [Defining ajax responses]()
 
 ### Setup
 - [Navigations]()

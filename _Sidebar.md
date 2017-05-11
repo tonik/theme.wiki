@@ -5,17 +5,16 @@
 
 # Architecture
 - [Directory Structure]()
+- [Asset]()
 - [Config]()
 - [Template]()
 - [Autoloader]()
 - [Service Container]()
 
 # Basics
-- [Introduction]()
-
 ### Http
-- [Assets]()
-- [Ajaxes]()
+- [Registering stylesheets and scripts]()
+- [Defining ajaxes responses]()
 
 ### Setup
 - [Navigations]()

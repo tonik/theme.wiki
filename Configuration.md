@@ -1,6 +1,24 @@
-## Filling Theme Details
+## Configuration Files
 
-Starter uses placeholder strings for various theme details and information (like name, description and project textdomain), so you can simply find and replace it with your editor. However, it is faster to use our CLI to do it for us. Here a list of all used placeholders with descriptions:
+All of the configuration settings of a theme are stored in the `config/` directory and main `style.css` file. 
+
+#### `style.css`
+
+Standard theme stylesheet file. Defines all displayed details about the theme. Refer to [Codex](https://codex.wordpress.org/Theme_Development#Theme_Stylesheet) for more comprehensive information.
+
+#### `config/app.php`
+
+Each option has a short description to let you know about the usage.
+
+> You may easily access these configuration values using the global `config` helper function. Read about this in [Config]() documentation.
+
+#### `config/app.json`
+
+This configuration file is used by theme builder during the build process. Defines a list of front-end assets used by a theme. Also, setups build and development settings.
+
+## Theme Details
+
+Starter uses placeholder strings for various theme details and information (like name, description and project textdomain), so you can simply find and replace it with your editor. Here a list of all used placeholders with descriptions:
 
 - `{{ theme.name }}` - Theme name.
 - `{{ theme.url }}` - URL to the theme.

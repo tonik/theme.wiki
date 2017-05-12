@@ -64,6 +64,18 @@ Configure its settings in `config/app.json` file and start Webpack's development
 }
 ```
 
+For example, if you are using Wocker, simply pass `wocker.dev` domain as proxy field value:
+
+```json
+"settings": {
+    "browserSync": {
+        "host": "localhost",
+        "port": 3000,
+        "proxy": "http://wocker.dev/"
+    }
+}
+```
+
 ### Registering project front-end dependencies
 
 ```bash

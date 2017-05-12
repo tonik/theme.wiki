@@ -2,6 +2,7 @@
 - [Installation](//github.com/tonik/tonik/wiki/Installation)
 - [Configuration](//github.com/tonik/tonik/wiki/Configuration)
 - [Development](//github.com/tonik/tonik/wiki/Development)
+- [Deployment](//github.com/tonik/tonik/wiki/Deployment)
 
 # Architecture
 - [CLI]()

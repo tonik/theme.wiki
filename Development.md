@@ -102,5 +102,5 @@ For example, if you are using [Wocker](https://wckr.github.io/), simply pass `wo
 }
 ```
 
-### Customizing build process
+## Customizing build process
 

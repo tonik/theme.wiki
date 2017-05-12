@@ -50,6 +50,10 @@ $ npm run watch
 
 ### Setting up BroswerSync
 
+[BroswerSync](https://browsersync.io/) can monitor your files for changes and automatically refresh browser for you.
+
+Configure its settings in `config/app.json` file and start Webpack's development server using the `npm run watch` command. Now, after every file modification, your changes will be instantly reflected in the browser.
+ 
 ```json
 "settings": {
     "browserSync": {

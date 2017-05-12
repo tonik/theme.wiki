@@ -22,7 +22,9 @@ $ npm install
 
 Now have all the necessary packages to run the build process and start developing your theme.
 
-#### Available commands
+#### Building a Theme
+
+There are few available commands which help you to build the theme for different environments:
 
 ```bash
 # Compiles unminified and unoptimized theme assets with source maps.
@@ -37,7 +39,7 @@ $ npm run production
 # Alias for `production` command.
 $ npm run prod
 
-# Builds assets for development, runs watcher and BroswerSync.
+# Builds assets for development, runs watcher (recompiles on files change) and BroswerSync (refreshes browser).
 $ npm run watch
 ```
 

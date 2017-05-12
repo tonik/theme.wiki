@@ -16,3 +16,10 @@ All files inside `public/` directory are ignored, it's recommended to not store 
 # Build a theme.
 $ npm run production
 ```
+
+After building we can clean up the `node_modules/`
+
+```bash
+# Remove node_modules folder.
+$ rm -rf node_modules/
+```

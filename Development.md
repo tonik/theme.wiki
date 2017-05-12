@@ -64,7 +64,7 @@ Configure its settings in `config/app.json` file and start Webpack's development
 }
 ```
 
-For example, if you are using Wocker, simply pass `wocker.dev` domain as proxy field value:
+For example, if you are using Wocker, simply pass `wocker.dev` domain as the proxy field value. After you should be able to visit your WordPress installation at http://localhost:3000/ address.
 
 ```json
 "settings": {

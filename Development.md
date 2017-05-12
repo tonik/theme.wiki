@@ -41,7 +41,8 @@ $ npm run production
 # Alias for `production` command.
 $ npm run prod
 
-# Builds assets for development, runs watcher (recompiles on files change) and BroswerSync (refreshes browser).
+# Builds assets for development, runs watcher (recompiles on change) 
+# and BroswerSync (refreshes browser).
 $ npm run watch
 ```
 

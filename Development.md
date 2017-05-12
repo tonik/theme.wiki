@@ -2,21 +2,27 @@
 
 Theme uses [NPM](https://www.npmjs.com/) as front-end dependency manager, [Composer](https://getcomposer.org/) as back-end dependency manager and [Webpack](https://webpack.js.org/) to compile and optimize its scripts, stylesheets and images. Make sure your development machine have installed following dependencies:
 
-- [Node.js](https://nodejs.org/) >= 6.0.0
+- [Node.js](https://nodejs.org/)
 - [NPM](https://www.npmjs.com/)
 - [Composer](https://getcomposer.org/)
 
-## Resolving dependences
+## Building a Theme
+
+#### Resolving dependences
+
+Before be able to build theme you have to resolve required dependencies.
 
 ```bash
 # Install composer dependencies.
-$ composer install -o
+$ composer install
 
 # Install node dependencies.
 $ npm install
 ```
 
-## Available commands
+Now have all the necessary packages to run the build process and start developing your theme.
+
+#### Available commands
 
 ```bash
 # Compiles unminified and unoptimized theme assets with source maps.
@@ -39,6 +45,6 @@ $ npm run watch
 
 ### Setting up BroswerSync
 
-### Registering project front-end dependences
+### Registering project front-end dependencies
 
-### Registering project backend-end dependences
+### Registering project backend-end dependencies

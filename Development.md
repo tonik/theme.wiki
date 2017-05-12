@@ -56,6 +56,8 @@ All of the Front-end packages necessary for your theme can be found in the `pack
 npm install foundation-sites
 ```
 
+Builder helps you also with importing. Instead of referring path directly to the `node_modules/` directory, simply include it with `~` at the beginning. Builder will take care of it for you.
+
 ```scss
 @import '~foundation-sites/scss/foundation';
 ```

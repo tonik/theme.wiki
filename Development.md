@@ -1,12 +1,14 @@
 ## Required tools
 
-Theme uses [NPM](https://www.npmjs.com/) as front-end dependency manager, [Composer](https://getcomposer.org/) as back-end dependency manager and [Webpack](https://webpack.js.org/) to compile and optimize its scripts, stylesheets and images. Make sure your development machine have installed following dependencies:
+Theme uses [NPM](https://www.npmjs.com/) as front-end dependency manager and [Composer](https://getcomposer.org/) as back-end dependency manager. Make sure your development machine have installed following dependencies:
 
 - [Node.js](https://nodejs.org/)
 - [NPM](https://www.npmjs.com/)
 - [Composer](https://getcomposer.org/)
 
 ## Building a Theme
+
+[Webpack](https://webpack.js.org/) is used to compile and optimize its scripts, stylesheets and images.
 
 #### Resolving dependences
 

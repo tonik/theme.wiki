@@ -46,6 +46,28 @@ $ npm run prod
 $ npm run watch
 ```
 
+## Handling project dependencies
+
+### Front-end dependencies
+
+```bash
+npm install foundation-sites
+```
+
+```scss
+@import '~foundation-sites/scss/foundation';
+```
+
+```js
+require('foundation-sites');
+```
+
+### Backend-end dependencies
+
+```bash
+composer require monolog/monolog
+```
+
 ## Environment configuration
 
 ### Setting up BroswerSync
@@ -74,26 +96,6 @@ For example, if you are using [Wocker](https://wckr.github.io/), simply pass `wo
         "proxy": "http://wocker.dev/"
     }
 }
-```
-
-### Registering project front-end dependencies
-
-```bash
-npm install foundation-sites
-```
-
-```scss
-@import '~foundation-sites/scss/foundation';
-```
-
-```js
-require('foundation-sites');
-```
-
-### Registering project backend-end dependencies
-
-```bash
-composer require monolog/monolog
 ```
 
 ## Customizing build process

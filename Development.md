@@ -47,6 +47,35 @@ $ npm run watch
 
 ### Setting up BroswerSync
 
+```json
+"settings": {
+    "browserSync": {
+        "host": "localhost",
+        "port": 3000,
+        "proxy": "http://localhost:8080/"
+    }
+}
+```
+
 ### Registering project front-end dependencies
 
+```bash
+npm install foundation-sites
+```
+
+```scss
+@import '~foundation-sites/scss/foundation';
+```
+
+```js
+require('foundation-sites');
+```
+
 ### Registering project backend-end dependencies
+
+```bash
+composer require monolog/monolog
+```
+
+## Customizing build process
+

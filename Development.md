@@ -50,6 +50,8 @@ $ npm run watch
 
 ### Front-end dependencies
 
+All of the Front-end packages necessary for your theme can be found in the `package.json`. Of course, you can specify and install other packages required by your project with [`npm install`](https://docs.npmjs.com/cli/install) command or by adding additional fields to the `package.json` file.
+
 ```bash
 npm install foundation-sites
 ```

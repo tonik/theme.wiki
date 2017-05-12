@@ -8,7 +8,7 @@ Theme uses [NPM](https://www.npmjs.com/) as front-end dependency manager and [Co
 
 ## Building a Theme
 
-[Webpack](https://webpack.js.org/) is used to compile and optimize its scripts, stylesheets and images.
+[Webpack](https://webpack.js.org/) is used to compile and optimize theme's scripts, stylesheets and images.
 
 #### Resolving dependences
 

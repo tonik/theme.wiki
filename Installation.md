@@ -24,7 +24,7 @@ You can also directly download or clone the repository to the `wp-content/themes
 $ git clone git@github.com:tonik/tonik.git <theme-name>
 ```
 
-## Resolving Theme Dependences
+## Resolving Theme Dependencies
 
 To property bootstrap a theme you have to fetch some required dependencies and compile its assets.
 

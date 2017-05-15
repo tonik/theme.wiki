@@ -11,6 +11,13 @@ A starter has a few dependencies. They were extracted to separate packages for e
 
 ## Creating New Theme
 
+WordPress themes lives in the `wp-content/themes` folder. This is where we have to fetch our fresh starter files.
+
+```bash
+# Go to the `themes` directory of your WordPress installation.
+$ cd wp-content/themes
+```
+
 Create project via `composer create-project` composer command.
 
 ```bash
@@ -23,13 +30,17 @@ You can also directly download or clone the repository to the `wp-content/themes
 # Clone repository to the <theme-name> folder.
 $ git clone git@github.com:tonik/tonik.git <theme-name>
 ```
-Dopisać o cd
 
 ## Resolving Theme Dependencies
 
-To property bootstrap a theme you have to fetch some required dependencies and compile its assets.
-
 > More detailed instructions about managing and building a theme you will find in [Development](https://github.com/tonik/tonik/wiki/Development) documentation.
+
+To property bootstrap a theme you have to fetch some required dependencies and compile its assets. Before that, make sure that you are in the root folder of the theme (where `package.json` and `composer.json` files are located).
+
+```bash
+# @ wp-content/themes
+$ cd <theme-name>
+```
 
 #### 1. Install back-end dependencies and generate an autoloading file.
 
@@ -46,7 +57,9 @@ $ npm install
 ```
 
 #### 3. Build a Theme
-Wyjaśnienie czemu
+
+Let's prebuild the theme to avoid error about missing enqueued assets.
+
 ```bash
 # Build a theme for development.
 $ npm run dev

@@ -50,7 +50,7 @@ $ npm run watch
 
 ### Front-end dependencies
 
-All of the Front-end packages necessary for your theme can be found in the `package.json`. Of course, you can specify and install other packages required by your project with [`npm install`](https://docs.npmjs.com/cli/install) command or by adding additional fields to the `package.json` file.
+All of the front-end packages necessary for your theme can be found in the `package.json`. Of course, you can specify and install other packages required by your project with [`npm install`](https://docs.npmjs.com/cli/install) command or by adding additional fields to the `package.json` file.
 
 ```bash
 npm install foundation-sites
@@ -73,6 +73,8 @@ import $ from 'jquery'
 ```
 
 ### Backend-end dependencies
+
+The starter is configured to pull in Composer’s autoload file. All you need to do is require the desired package. Afterward, it will be available inside every component of project.
 
 ```bash
 composer require monolog/monolog

@@ -119,12 +119,10 @@ For example, if you are using [Wocker](https://wckr.github.io/), simply pass `wo
 
 ## Customizing build process
 
-#### Adding new assets entries
+### Adding new assets entries
 
-#### Customizing files output paths and filenames
+### Customizing files output paths and filenames
 
-#### Additional settings
+### Additional settings
 
-#### Giving access to the global variables inside theme's scripts 
-
-#### 
+### Giving access to the global variables inside theme's scripts 

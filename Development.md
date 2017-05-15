@@ -65,7 +65,7 @@ Builder helps you also with importing third-parity stylesheet libraries. Instead
 Thanks to Babel you can use all of [ES6](https://babeljs.io/learn-es2015/) goodness. Especially, importing external scripts as modules.
 
 ```js
-// AMD
+// CommonJS
 require('foundation-sites')
 
 // ES6 Modules

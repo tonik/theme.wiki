@@ -119,9 +119,9 @@ For example, if you are using [Wocker](https://wckr.github.io/), simply pass `wo
 
 ## Customizing build process
 
-### Adding new assets entries
+### Adding new asset entries
 
-### Customizing files output paths and filenames
+### Customizing asset output paths and filenames
 
 ### Additional features settings
 

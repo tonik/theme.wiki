@@ -23,6 +23,7 @@ You can also directly download or clone the repository to the `wp-content/themes
 # Clone repository to the <theme-name> folder.
 $ git clone git@github.com:tonik/tonik.git <theme-name>
 ```
+Dopisać o cd
 
 ## Resolving Theme Dependencies
 
@@ -45,7 +46,7 @@ $ npm install
 ```
 
 #### 3. Build a Theme
-
+Wyjaśnienie czemu
 ```bash
 # Build a theme for development.
 $ npm run dev

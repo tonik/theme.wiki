@@ -1,18 +1,37 @@
+## Server requirements
+
+This theme follows WordPress [recommended requirements](https://wordpress.org/about/requirements/). Your server must fulfill requirements:
+
+- At least PHP >= 5.6 (PHP >= 7.0 is recommended)
+- MySQL >=5.6 or MariaDB >=10.0
+- The mod_rewrite Apache module
+
 ```bash
-git clone <repo-url> <directory-name>
+# @ /wp-content/themes
+# Clone repository to the themes folder.
+$ git clone git@github.com:<repository>/<theme-name>.git <theme-name>
 ```
 
-```bash
-# Install composer dependencies.
-$ composer install -o --no-dev
+## Bootstrapping a Theme
 
-# Install node dependencies.
+```bash
+# @ /wp-content/themes
+# Change directory to the cloned folder.
+$ cd <theme-name>
+
+# @ /wp-content/themes/<theme-name>
+# Install required composer dependences (without these needed only to development).
+$ composer install -o --no-devs
+
+# @ /wp-content/themes/<theme-name>
+# Install required npm dependences for building a theme.
 $ npm install
 ```
 
 All files inside `public/` directory are ignored, it's recommended to not store compiled assets inside the repository, because of that we have to recompile theme after each deploy.
 
 ```bash
-# Build a theme.
-$ npm run production
+# @ /wp-content/themes/<theme-name>
+# Build theme assets for production.
+$ npm run prod
 ```

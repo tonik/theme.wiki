@@ -123,6 +123,6 @@ For example, if you are using [Wocker](https://wckr.github.io/), simply pass `wo
 
 ### Customizing files output paths and filenames
 
-### Additional settings
+### Additional features settings
 
 ### Giving access to the global variables inside theme's scripts 

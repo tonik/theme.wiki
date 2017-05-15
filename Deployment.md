@@ -6,13 +6,17 @@ This theme follows WordPress [recommended requirements](https://wordpress.org/ab
 - MySQL >=5.6 or MariaDB >=10.0
 - The mod_rewrite Apache module
 
+## Installing a Theme
+
+Download or clone theme repository to the wp-content/themes directory.
+
 ```bash
 # @ /wp-content/themes
 # Clone repository to the themes folder.
 $ git clone git@github.com:<repository>/<theme-name>.git <theme-name>
 ```
 
-## Bootstrapping a Theme
+Go into theme directory and run following commands to resolve dependencies and build a theme.
 
 ```bash
 # @ /wp-content/themes

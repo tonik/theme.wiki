@@ -2,7 +2,7 @@
 
 Tonik Starter Theme uses [Composer](https://getcomposer.org/) and [NPM](https://www.npmjs.com/) to manage its dependencies. Make sure you have both installed on your machine before using this starter.
 
-## Dependences
+## Dependencies
 
 A starter has a few dependencies. They were extracted to separate packages for easy installation and managing via Composer and NPM package managers.
 

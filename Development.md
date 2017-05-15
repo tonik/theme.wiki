@@ -74,10 +74,17 @@ import $ from 'jquery'
 
 ### Backend-end dependencies
 
-The starter is configured to pull in Composer’s autoload file. All you need to do is require the desired package. Afterward, it will be available inside every component of project.
+The starter is configured to pull in Composer’s autoload file. All you need to do is require the desired package.
 
 ```bash
 composer require monolog/monolog
+```
+
+Afterward, it will be available inside every component of the project. Just import package namespaces.
+
+```php
+use Monolog\Logger;
+use Monolog\Handler\StreamHandler;
 ```
 
 ## Environment configuration

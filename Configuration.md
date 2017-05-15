@@ -1,4 +1,4 @@
-Starter uses placeholder strings for various theme details and information (like name, description and project textdomain), so you can simply find and replace it with your editor. Here a list of all used placeholders with descriptions:
+Starter uses placeholder strings for various theme details and information (like name, description and project textdomain), so you can simply find and replace it with your editor (lub użyj komendy (poniżej)). Here a list of all used placeholders with descriptions:
 
 - `{{ theme.name }}` - Theme name.
 - `{{ theme.url }}` - URL to the theme.

@@ -80,7 +80,7 @@ The starter is configured to pull in Composer’s autoload file. All you need to
 composer require monolog/monolog
 ```
 
-Afterward, it will be available inside every component of the project. Just import package namespaces.
+Afterward, it will be available inside every component of the project. Just import package namespaces and use it.
 
 ```php
 use Monolog\Logger;

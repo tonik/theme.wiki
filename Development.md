@@ -103,11 +103,11 @@ Configure its settings in `config/app.json` file and start Webpack's development
  
 ```json
 "settings": {
-    "browserSync": {
-        "host": "localhost",
-        "port": 3000,
-        "proxy": "http://localhost:8080/"
-    }
+  "browserSync": {
+    "host": "localhost",
+    "port": 3000,
+    "proxy": "http://localhost:8080/"
+  }
 }
 ```
 
@@ -115,11 +115,11 @@ For example, if you are using [Wocker](//wckr.github.io/), simply pass `wocker.d
 
 ```json
 "settings": {
-    "browserSync": {
-        "host": "localhost",
-        "port": 3000,
-        "proxy": "http://wocker.dev/"
-    }
+  "browserSync": {
+    "host": "localhost",
+    "port": 3000,
+    "proxy": "http://wocker.dev/"
+  }
 }
 ```
 

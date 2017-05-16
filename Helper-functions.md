@@ -56,9 +56,7 @@ $textdomain = config()['textdomain'];
 #### `template()`
 
 Makes easy to render different templates part stored in separated files. Call with template path to in
-Give an array of values as the second argument in order to pass dedicated variables for this view.
-
-More detailed usage description in [Template documentation]().
+Give an array of values as the second argument in order to pass dedicated variables for this view. More detailed usage description in [Template documentation]().
 
 ```html
 <!-- @ resources/templates/partials/button.tpl.php -->

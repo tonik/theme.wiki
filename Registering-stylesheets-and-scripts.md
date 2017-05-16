@@ -45,7 +45,7 @@ Provide an array of assets file paths to the `assets` list. They should be regis
 }
 ```
 
-#### 3. Register and enqueue for WordPress
+#### 3. Register and enqueue assets in WordPress
 
 Your assets should be enqueued inside `app/Http/assets.php` file in `register_stylesheets` or `register_scripts` functions which are hooked to the `wp_enqueue_scripts` action.
 

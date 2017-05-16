@@ -127,7 +127,30 @@ For example, if you are using [Wocker](https://wckr.github.io/), simply pass `wo
 
 Builder rules and procedures are stored in the `build/` directory. There is a standard `webpack.config.js` and `app.config.js` which contains builder default settings. These settings are extended with theme's `config/app.json` configuration file where you can easily overwrite these defaults.
 
-### Customizing asset output paths and filenames
+### Customizing asset filenames and output paths
+
+You can control outputted names with `outputs` property in `config/app.json` file. Object structure should look like this:
+
+```json
+"outputs": {
+  "css": { "filename": "css/[name].css" },
+  "font": { "filename": "fonts/[name].[ext]" },
+  "image": { "filename": "images/[name].[ext]" },
+  "javascript": { "filename": "js/[name].js" }
+}
+```
+
+As you see, filenames have to use [Webpack placeholders](https://webpack.js.org/configuration/output/#output-filename) to determine asset name or extension.
+
+```js
+paths: {
+    public: path.resolve(__dirname, '../public'),
+    sass: path.resolve(__dirname, '../resources/assets/sass'),
+    fonts: path.resolve(__dirname, '../resources/assets/fonts'),
+    images: path.resolve(__dirname, '../resources/assets/images'),
+    javascript: path.resolve(__dirname, '../resources/assets/javascript')
+},
+```
 
 ### Additional features settings
 

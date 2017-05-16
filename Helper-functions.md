@@ -96,5 +96,5 @@ use function App\Theme\asset;
 
 $path = asset_path('css/app.css');
 
-// $path: '//localhost:3000/public/css/app.css'
+// $path: 'http://<website-address>/wp-content/themes/<theme-name>/public/css/app.css'
 ```

@@ -1,10 +1,10 @@
 ## Required tools
 
-Theme uses [NPM](https://www.npmjs.com/) as front-end dependency manager and [Composer](https://getcomposer.org/) as back-end dependency manager. Make sure your development machine have installed following dependencies:
+Theme uses [NPM](//www.npmjs.com/) as front-end dependency manager and [Composer](//getcomposer.org/) as back-end dependency manager. Make sure your development machine have installed following dependencies:
 
-- [Node.js](https://nodejs.org/)
-- [NPM](https://www.npmjs.com/)
-- [Composer](https://getcomposer.org/)
+- [Node.js](//nodejs.org/)
+- [NPM](//www.npmjs.com/)
+- [Composer](//getcomposer.org/)
 
 ## Building a Theme
 
@@ -61,7 +61,7 @@ All of the front-end packages necessary for your theme can be found in the `pack
 npm install foundation-sites
 ```
 
-Builder helps you also with importing third-parity stylesheet libraries. Instead of referring path directly to the `node_modules/` directory, simply include it with `~` at the beginning. Builder will take care of it for you.
+Builder helps you also with importing third-party stylesheet libraries. Instead of referring path directly to the `node_modules/` directory, simply include it with `~` at the beginning. Builder will take care of it for you.
 
 ```scss
 @import '~foundation-sites/scss/foundation';
@@ -97,7 +97,7 @@ use Monolog\Handler\StreamHandler;
 
 ### Setting up BroswerSync
 
-[BroswerSync](https://browsersync.io/) can monitor your files for changes and automatically refresh browser for you.
+[BroswerSync](//browsersync.io/) can monitor your files for changes and automatically refresh browser for you.
 
 Configure its settings in `config/app.json` file and start Webpack's development server using the `npm run watch` command. Now, after every file modification, your changes will be instantly reflected in the browser.
  
@@ -111,7 +111,7 @@ Configure its settings in `config/app.json` file and start Webpack's development
 }
 ```
 
-For example, if you are using [Wocker](https://wckr.github.io/), simply pass `wocker.dev` domain as the proxy field value. After you should be able to visit your WordPress installation at http://localhost:3000/ address.
+For example, if you are using [Wocker](//wckr.github.io/), simply pass `wocker.dev` domain as the proxy field value. After you should be able to visit your WordPress installation at http://localhost:3000/ address.
 
 ```json
 "settings": {
@@ -144,4 +144,24 @@ As you see, filenames have to use [Webpack placeholders](https://webpack.js.org/
 
 ### Additional features settings
 
+Additional features can be configured within `settings` property.
+
+```json
+"settings": {
+  "browserSync": {
+    "host": "localhost",
+    "port": 3000,
+    "proxy": "http://localhost:8080/"
+  }
+}
+```
+
+List of available options:
+
+- `browserSync` - {Object} - Settings for [BroswerSync](//github.com/Va1/browser-sync-webpack-plugin) plugin.
+- `sourceMaps` - {Boolean} - Output assets source maps. Default to `true`.
+- `styleLint` - {Boolean} - Lint project stylesheets. Default to `true`.
+
 ### Giving access to the global variables inside theme's scripts 
+
+### Linting project stylesheets

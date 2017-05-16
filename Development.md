@@ -164,4 +164,6 @@ List of available options:
 
 ### Giving access to the global variables inside theme's scripts 
 
+To bypass conflicts with global variables, Webpack encloses projects scripts in a new scope. This force you explicitly say which variables you want to inside your bundle.
+
 ### Linting project stylesheets

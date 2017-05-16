@@ -71,4 +71,20 @@ template(['partials/button', 'input'], ['title' => 'Click me'])
 
 #### `asset()`
 
+```php
+use function App\Theme\asset;
+
+$asset = asset('css/app.css');
+
+// $asset: class Tonik\Gin\Asset()
+```
+
 #### `asset_path()`
+
+```php
+use function App\Theme\asset;
+
+$path = asset_path('css/app.css');
+
+// $path: '//localhost:3000/public/css/app.css'
+```

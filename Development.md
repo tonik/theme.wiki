@@ -190,3 +190,13 @@ import Backbone from 'backbone'
 ```
 
 ### Linting project stylesheets
+
+You can configure linting rules for project in `.stylelintrc` file. By default, starter setups only 4 space indentation. It doesn't enforce you to uncomfortable settings, so feel free to add here your own set of rules which lays to you the best. All available rules you can find in [Stylelint website](https://stylelint.io/user-guide/rules/).
+
+```json
+{
+  "rules": {
+    "indentation": 4
+  }
+}
+```

@@ -29,13 +29,19 @@ $config = theme()->get('config');
 
 #### `config()`
 
+Alias function for resolving theme configuration from the container.
+
+The argumentless call will give you an instance of `Tonik\Gin\Config` class which implement the `ArrayAccess` interface so you can iterate on it as on standard array.
+
 ```php
 use function App\Theme\config;
 
 $config = config();
 
-// $config: ['textdomain' => 'textdomain-slug']
+// $config: class Tonik\Gin\Config(['textdomain' => 'textdomain-slug'])
 ```
+
+You can also resolve direct configuration values. Simply run `config` function with entry key as an argument.
 
 ```php
 use function App\Theme\config;

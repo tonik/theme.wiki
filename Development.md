@@ -119,7 +119,7 @@ For example, if you are using [Wocker](https://wckr.github.io/), simply pass `wo
 
 ## Customizing build process
 
-Builder rules and procedures are stored in the `build/` directory. Here you will find standard `webpack.config.js` and `app.config.js` which contains default settings. These settings are extended with theme's `config/app.json` configuration file where you can easily overwrite default settings.
+Builder rules and procedures are stored in the `build/` directory. Here you will find standard `webpack.config.js` and `app.config.js` which contains builder default settings. These settings are extended with theme's `config/app.json` configuration file where you can easily overwrite default settings.
 
 ### Adding new asset entries
 

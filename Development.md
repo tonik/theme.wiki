@@ -15,6 +15,8 @@ Theme uses [NPM](https://www.npmjs.com/) as front-end dependency manager and [Co
 Before be able to build theme you have to resolve required dependencies.
 
 ```bash
+# @ /wp-content/themes/<theme-name>
+
 # Install composer dependencies.
 $ composer install
 
@@ -29,6 +31,8 @@ Now have all the necessary packages to run the build process and start developin
 There are few available commands which help you to build the theme for different environments:
 
 ```bash
+# @ /wp-content/themes/<theme-name>
+
 # Compiles unminified and unoptimized theme assets with source maps.
 $ npm run development
 
@@ -53,6 +57,7 @@ $ npm run watch
 All of the front-end packages necessary for your theme can be found in the `package.json`. Of course, you can specify and install other packages required by your project with [`npm install`](https://docs.npmjs.com/cli/install) command or by adding additional fields to the `package.json` file.
 
 ```bash
+# @ /wp-content/themes/<theme-name>
 npm install foundation-sites
 ```
 
@@ -77,6 +82,7 @@ import $ from 'jquery'
 The starter is configured to pull in Composer’s autoload file. All you need to do is require the desired package.
 
 ```bash
+# @ /wp-content/themes/<theme-name>
 composer require monolog/monolog
 ```
 
@@ -210,9 +216,10 @@ add_action('wp_enqueue_scripts', 'App\Theme\Http\register_scripts');
 
 #### 4. Run theme builder
 
-
+Finally. you have to run builder to compile newly added assets.
 
 ```bash
+# @ /wp-content/themes/<theme-name>
 npm run dev
 ```
 

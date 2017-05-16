@@ -164,6 +164,29 @@ List of available options:
 
 ### Giving access to the global variables inside theme's scripts 
 
-To bypass conflicts with global variables, Webpack encloses projects scripts in a new scope. This force you explicitly say which variables you want to inside your bundle.
+To bypass conflicts with global variables, Webpack encloses projects scripts in a new scope. This force you explicitly say which variables you want to inside your bundle. 
+
+By default, starter gives you access to the jQuery included with WordPress.
+
+```json
+"externals": {
+  "jquery": "jQuery"
+}
+```
+
+Simply add to the list new entry where the key is a name under which external will be available and value is the name of a global variable.
+
+```json
+"externals": {
+  "jquery": "jQuery",
+  "backbone": "Backbone"
+}
+```
+
+Now, you can import this variable inside your theme scripts.
+
+```js
+import Backbone from 'backbone'
+```
 
 ### Linting project stylesheets

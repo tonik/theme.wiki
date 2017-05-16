@@ -154,26 +154,6 @@ You can control outputted names with `outputs` property in `config/app.json` fil
 
 As you see, filenames have to use [Webpack placeholders](https://webpack.js.org/configuration/output/#output-filename) to determine asset name or extension.
 
-### Additional features settings
-
-Additional features can be configured within `settings` property.
-
-```json
-"settings": {
-  "browserSync": {
-    "host": "localhost",
-    "port": 3000,
-    "proxy": "http://localhost:8080/"
-  }
-}
-```
-
-List of available options:
-
-- `browserSync` - {Object} - Settings for [BroswerSync](//github.com/Va1/browser-sync-webpack-plugin) plugin.
-- `sourceMaps` - {Boolean} - Output assets source maps. Default to `true`.
-- `styleLint` - {Boolean} - Lint project stylesheets. Default to `true`.
-
 ### Giving access to the global variables inside theme's scripts 
 
 To bypass conflicts with global variables, scripts outputted by Webpack are encloses inside scope. This force you explicitly say which external variables you want inside theme scripts. 
@@ -200,3 +180,23 @@ Now, you can import this variable inside your theme scripts.
 ```js
 import Backbone from 'backbone'
 ```
+
+### Additional features settings
+
+Additional features can be configured within `settings` property.
+
+```json
+"settings": {
+  "browserSync": {
+    "host": "localhost",
+    "port": 3000,
+    "proxy": "http://localhost:8080/"
+  }
+}
+```
+
+List of available options:
+
+- `browserSync` - {Object} - Settings for [BroswerSync](//github.com/Va1/browser-sync-webpack-plugin) plugin.
+- `sourceMaps` - {Boolean} - Output assets source maps. Default to `true`.
+- `styleLint` - {Boolean} - Lint project stylesheets. Default to `true`.

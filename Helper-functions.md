@@ -29,7 +29,7 @@ $config = theme()->get('config');
 
 #### `config()`
 
-Alias function for resolving theme configuration from the container.
+Alias function for resolving theme configuration defined in `config/app.php` file.
 
 The argumentless call will give you an instance of `Tonik\Gin\Config` class which implement the `ArrayAccess` interface so you can iterate on it as on standard array. Learn more in [Config documentation]().
 
@@ -96,5 +96,5 @@ use function App\Theme\asset;
 
 $path = asset_path('css/app.css');
 
-// $path: 'http://<website-address>/wp-content/themes/<theme-name>/public/css/app.css'
+// $path: '<website-address>/wp-content/themes/<theme-name>/public/css/app.css'
 ```

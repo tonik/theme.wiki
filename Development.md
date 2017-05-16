@@ -142,16 +142,6 @@ You can control outputted names with `outputs` property in `config/app.json` fil
 
 As you see, filenames have to use [Webpack placeholders](https://webpack.js.org/configuration/output/#output-filename) to determine asset name or extension.
 
-```js
-paths: {
-    public: path.resolve(__dirname, '../public'),
-    sass: path.resolve(__dirname, '../resources/assets/sass'),
-    fonts: path.resolve(__dirname, '../resources/assets/fonts'),
-    images: path.resolve(__dirname, '../resources/assets/images'),
-    javascript: path.resolve(__dirname, '../resources/assets/javascript')
-},
-```
-
 ### Additional features settings
 
 ### Giving access to the global variables inside theme's scripts 

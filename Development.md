@@ -119,9 +119,29 @@ For example, if you are using [Wocker](https://wckr.github.io/), simply pass `wo
 
 ## Customizing build process
 
-Builder rules and procedures are stored in the `build/` directory. Here you will find standard `webpack.config.js` and `app.config.js` which contains builder default settings. These settings are extended with theme's `config/app.json` configuration file where you can easily overwrite default settings.
+Builder rules and procedures are stored in the `build/` directory. There is a standard `webpack.config.js` and `app.config.js` which contains builder default settings. These settings are extended with theme's `config/app.json` configuration file where you can easily overwrite these defaults.
 
 ### Adding new asset entries
+
+Inside your theme's `config/app.js` you will find `assets` property. It holds a list of file paths which will be processed by the builder and outputted to the `public` directory.
+
+As you can see, by default, we already building main stylesheets and scripts of theme and framework.
+
+```json
+"assets": {
+  "app": [
+    "./resources/assets/js/app.js",
+    "./resources/assets/sass/app.scss"
+  ],
+
+  "foundation": [
+    "./resources/assets/js/foundation.js",
+    "./resources/assets/sass/foundation.scss"
+  ]
+}
+```
+
+Let's assume you need to add additional script. It will be loaded separately, only on the specific page. Of course, you have to start with creating an actual file in the `resources/assets/js` folder.
 
 ### Customizing asset output paths and filenames
 

@@ -6,6 +6,8 @@ All helpers should be stored in `app/helpers.php` file. Feel free to define your
 
 Helper function for accessing global Theme Service Container. Read more about usage in [Service Container]() documentation.
 
+Calling without any parameter will give you whole theme container object.
+
 ```php
 use function App\Theme\theme;
 
@@ -14,11 +16,13 @@ $theme = theme();
 // $theme: class Tonik\Gin\Foundation\Theme()
 ```
 
+You can easily resolve services from the container by calling `theme($key)` function with service registration key.
+
 ```php
 use function App\Theme\theme;
 
-$config = theme()->get('config');
 $config = theme('config');
+$config = theme()->get('config');
 
 // $config: class Tonik\Gin\Config()
 ```

@@ -35,7 +35,7 @@ Standard theme stylesheet file. Defines all displayed details about the theme. R
 
 Configuration for theme structure paths, files to autoload and other settings of core functionalities. Each option has a short description to let you know about the usage.
 
-> You may easily access these configuration values using the global `config` helper function. Read about this in [Config]() documentation.
+> You may easily access these configuration values using the global `config` helper function. Read about this in [Helper functions]() documentation.
 
 #### `config/app.json`
 

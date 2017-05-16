@@ -174,7 +174,7 @@ By default, starter gives you access to the jQuery included with WordPress.
 }
 ```
 
-Simply add to the list new entry where the key is a name under which external will be available and value is the name of a global variable.
+Simply add to the list new entry where the key is a name under which external will be available and the name of global variable as value.
 
 ```json
 "externals": {

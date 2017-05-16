@@ -18,7 +18,7 @@
 - [Handling translations]()
 
 ### Http
-- [Registering stylesheets and scripts]()
+- [Registering stylesheets and scripts](//github.com/tonik/tonik/wiki/Registering-stylesheets-and-scripts)
 - [Defining ajax responses]()
 
 ### Setup

@@ -2,7 +2,7 @@
 
 #### `theme()`
 
-> More details about using theme container in [Service Container documentation]().
+> More details about using theme service container in [Service Container documentation]().
 
 ```php
 use function App\Theme\theme;
@@ -44,25 +44,25 @@ $textdomain = config()['textdomain'];
 #### `template()`
 
 ```html
-<!-- button.tpl.php -->
+<!-- @ resources/templates/partials/button.tpl.php -->
 <button><?= $title ?></button>
 ```
 ```php
 use function App\Theme\template;
 
-template('button', ['title' => 'Click me']);
+template('partials/button', ['title' => 'Click me']);
 
 // Outputs: <button>Click me</button>
 ```
 
 ```html
-<!-- button-input.tpl.php -->
+<!-- @ resources/templates/partials/button-input.tpl.php -->
 <input type="submit" value="<?= $title ?>">
 ```
 ```php
 use function App\Theme\template;
 
-template(['button', 'input'], ['title' => 'Click me'])
+template(['partials/button', 'input'], ['title' => 'Click me'])
 
 // Outputs: <input type="submit" value="Click me">
 ```

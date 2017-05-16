@@ -164,9 +164,9 @@ List of available options:
 
 ### Giving access to the global variables inside theme's scripts 
 
-To bypass conflicts with global variables, Webpack encloses projects scripts in a new scope. This force you explicitly say which variables you want inside scripts. 
+To bypass conflicts with global variables, scripts outputted by Webpack are encloses inside scope. This force you explicitly say which external variables you want inside theme scripts. 
 
-By default, starter gives you access to the jQuery included with WordPress.
+By default, starter gives you access to the jQuery shipped with WordPress.
 
 ```json
 "externals": {
@@ -174,7 +174,7 @@ By default, starter gives you access to the jQuery included with WordPress.
 }
 ```
 
-Simply add to the list new entry where the key is a name under which external will be available and the name of global variable as value.
+Simply add to the list new entry where the key is a name under which external will be available and the name of the global variable as value.
 
 ```json
 "externals": {
@@ -191,7 +191,7 @@ import Backbone from 'backbone'
 
 ### Linting project stylesheets
 
-You can configure linting rules for project in `.stylelintrc` file. By default, starter setups only 4 space indentation. It doesn't enforce you to uncomfortable settings, so feel free to add here your own set of rules which lays to you the best. All available rules you can find in [Stylelint website](https://stylelint.io/user-guide/rules/).
+You can configure linting rules for project in `.stylelintrc` file. By default, starter setups only 4 space indentation. It doesn't enforce you to uncomfortable settings, so feel free to add here your own set of rules which lays to you the best. All available rules you can find on [Stylelint website](https://stylelint.io/user-guide/rules/).
 
 ```json
 {

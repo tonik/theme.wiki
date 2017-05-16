@@ -4,7 +4,7 @@ All helpers should be stored in `app/helpers.php` file. Feel free to define your
 
 #### `theme()`
 
-Helper function which helps for [Service Container]()
+Helper function for accessing global Theme Service Container. Read more about usage in [Service Container]() documentation.
 
 ```php
 use function App\Theme\theme;

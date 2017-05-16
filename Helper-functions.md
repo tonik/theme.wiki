@@ -86,6 +86,8 @@ template(['partials/button', 'input'], ['title' => 'Click me']);
 
 #### `asset()`
 
+
+
 ```php
 use function App\Theme\asset;
 
@@ -96,10 +98,22 @@ $asset = asset('css/app.css');
 
 #### `asset_path()`
 
+Simplifies retrieving URLs of the theme's static assets.
+
 ```php
 use function App\Theme\asset;
 
 $path = asset_path('css/app.css');
 
 // $path: '<website-address>/wp-content/themes/<theme-name>/public/css/app.css'
+```
+
+It's especially helpful when registering application stylesheets and scripts or referencing images.
+
+```php
+wp_enqueue_style('app', asset_path('css/app.css'));
+```
+
+```php
+<img src="<?= asset_path('images/logotype.png') ?>">
 ```

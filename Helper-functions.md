@@ -31,7 +31,7 @@ $config = theme()->get('config');
 
 Alias function for resolving theme configuration from the container.
 
-The argumentless call will give you an instance of `Tonik\Gin\Config` class which implement the `ArrayAccess` interface so you can iterate on it as on standard array.
+The argumentless call will give you an instance of `Tonik\Gin\Config` class which implement the `ArrayAccess` interface so you can iterate on it as on standard array. Learn more in [Config documentation]().
 
 ```php
 use function App\Theme\config;
@@ -74,7 +74,7 @@ template('partials/button', ['title' => 'Click me']);
 ```php
 use function App\Theme\template;
 
-template(['partials/button', 'input'], ['title' => 'Click me'])
+template(['partials/button', 'input'], ['title' => 'Click me']);
 
 // Outputs: <input type="submit" value="Click me">
 ```

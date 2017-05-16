@@ -123,6 +123,18 @@ For example, if you are using [Wocker](//wckr.github.io/), simply pass `wocker.d
 }
 ```
 
+### Linting project stylesheets
+
+You can configure linting rules for project in `.stylelintrc` file. By default, starter setups only 4 space indentation. It doesn't enforce you to uncomfortable settings, so feel free to add here your own set of rules which lays to you the best. All available rules you can find on [Stylelint website](https://stylelint.io/user-guide/rules/).
+
+```json
+{
+  "rules": {
+    "indentation": 4
+  }
+}
+```
+
 ## Customizing build process
 
 Builder rules and procedures are stored in the `build/` directory. There is a standard `webpack.config.js` and `app.config.js` which contains builder default settings. These settings are extended with theme's `config/app.json` configuration file where you can easily overwrite these defaults.
@@ -187,16 +199,4 @@ Now, you can import this variable inside your theme scripts.
 
 ```js
 import Backbone from 'backbone'
-```
-
-### Linting project stylesheets
-
-You can configure linting rules for project in `.stylelintrc` file. By default, starter setups only 4 space indentation. It doesn't enforce you to uncomfortable settings, so feel free to add here your own set of rules which lays to you the best. All available rules you can find on [Stylelint website](https://stylelint.io/user-guide/rules/).
-
-```json
-{
-  "rules": {
-    "indentation": 4
-  }
-}
 ```

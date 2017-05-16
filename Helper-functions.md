@@ -114,6 +114,6 @@ It's especially helpful when registering application stylesheets and scripts or 
 wp_enqueue_style('app', asset_path('css/app.css'));
 ```
 
-```php
+```html
 <img src="<?= asset_path('images/logotype.png') ?>">
 ```

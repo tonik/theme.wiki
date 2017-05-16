@@ -18,11 +18,11 @@ As you can see, by default, we already building main stylesheets and scripts of 
 
 Let's assume you need to add additional script. It will be loaded separately, only on the specific page. 
 
-#### 1. Create new assets files.
+### 1. Create new assets files.
 
 Of course, you have to start with creating an actual file in a proper `resources/assets` folder.
 
-#### 2. Add assets to the builder list
+### 2. Add assets to the builder list
 
 Provide an array of assets file paths to the `assets` list. They should be registered under a unique key name in the `assets` property.
 
@@ -45,7 +45,7 @@ Provide an array of assets file paths to the `assets` list. They should be regis
 }
 ```
 
-#### 3. Register and enqueue assets in WordPress
+### 3. Register and enqueue assets in WordPress
 
 Your assets should be enqueued inside `app/Http/assets.php` file in `register_stylesheets` or `register_scripts` functions which are hooked to the `wp_enqueue_scripts` action.
 
@@ -83,7 +83,7 @@ function register_scripts() {
 add_action('wp_enqueue_scripts', 'App\Theme\Http\register_scripts');
 ```
 
-#### 4. Run theme builder
+### 4. Run theme builder
 
 Finally, you have to run builder to compile newly added assets.
 

@@ -28,7 +28,7 @@ use function App\Theme\config;
 
 $config = config();
 
-// $config: class Tonik\Gin\Config(['textdomain' => 'textdomain-slug'])
+// $config: ['textdomain' => 'textdomain-slug']
 ```
 
 ```php

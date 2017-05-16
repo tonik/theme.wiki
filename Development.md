@@ -216,7 +216,7 @@ add_action('wp_enqueue_scripts', 'App\Theme\Http\register_scripts');
 
 #### 4. Run theme builder
 
-Finally. you have to run builder to compile newly added assets.
+Finally, you have to run builder to compile newly added assets.
 
 ```bash
 # @ /wp-content/themes/<theme-name>

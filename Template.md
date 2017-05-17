@@ -44,6 +44,7 @@ $template->getPath();
 ### Rendering template
 
 ```html
+<!-- @ resources/templates/button.tpl.php -->
 <button>Click me!</button>
 ```
 ```php
@@ -51,6 +52,7 @@ $template->render();
 ```
 
 ```html
+<!-- @ resources/templates/button.tpl.php -->
 <button><?= $title =></button>
 ```
 ```php

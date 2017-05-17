@@ -5,26 +5,42 @@ The `Tonik\Gin\Foundation\Config` class provides a simple way for creating flexi
 #### Creating config
 
 ```php
-new Config(['textdomain' => 'theme-textdomain']);
+$config = new Config(['textdomain' => 'theme-textdomain']);
+
+// $config: class Tonik\Gin\Foundation\Config(['textdomain' => 'theme-textdomain'])
 ``` 
 
-#### Getting config values
+#### Getting all configuration values
+
+```php
+$config = new Config(['textdomain' => 'theme-textdomain']);
+
+$config->all();
+
+// ['textdomain' => 'theme-textdomain']
+```
+
+#### Getting single configuration values
 
 ```php
 $config = new Config(['textdomain' => 'theme-textdomain']);
 
 $config->get('textdomain');
+
+// 'theme-textdomain'
 ```
 
-#### Setting config values
+#### Setting single configuration values
 
 ```php
 $config = new Config(['textdomain' => 'theme-textdomain']);
 
 $config->set('textdomain', 'new-textdomain');
+
+// ['textdomain' => 'new-textdomain']
 ```
 
-#### Checking whether there an entry in config
+#### Checking whether there an entry in configuration
 
 ```php
 $config = new Config(['textdomain' => 'theme-textdomain']);

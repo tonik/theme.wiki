@@ -20,9 +20,11 @@ $config = new Config([
 ]);
 
 $asset = new Asset($config);
-
-$asset->setFile('js/app.js');
 ``` 
+
+```php
+$asset->setFile('js/app.js');
+```
 
 #### Getting asset relative path
 

@@ -2,7 +2,7 @@ The `Tonik\Gin\Foundation\Config` class provides a simple way for creating flexi
 
 ## Usage
 
-#### Creating config
+#### Initializing config
 
 ```php
 use Tonik\Gin\Foundation\Config;

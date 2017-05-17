@@ -6,6 +6,7 @@ The `Tonik\Gin\Asset\Asset` class provides simple API for retrieving information
 
 ```php
 use Tonik\Gin\Asset\Asset;
+use Tonik\Gin\Foundation\Config;
 
 $config = new Config([
     'paths' => [

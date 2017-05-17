@@ -50,9 +50,7 @@ You can also resolve direct configuration values. Simply run `config` function w
 ```php
 use function App\Theme\config;
 
-$textdomain = config()->get('textdomain');
 $textdomain = config('textdomain');
-$textdomain = config()['textdomain'];
 
 // $textdomain: 'textdomain-slug'
 ```

@@ -2,7 +2,7 @@ The `Tonik\Gin\Foundation\Autoloader` class helps with autoloading theme compone
 
 ## Usage
 
-#### Initializing autoloader
+### Initializing autoloader
 
 ```php
 use Tonik\Gin\Foundation\Config;
@@ -16,9 +16,31 @@ $config = new Config([
         'app' => 'app',
     ],
     'autoload' => [
-        'file/to/load.php',
+        'Http/assets.php',
     ]
 ]);
 
-$asset = new Autoloader($config);
+$autoloader = new Autoloader($config);
 ``` 
+
+### Registering autoloader and requiring listed components
+
+```php
+$autoloader->register();
+```
+
+### Getting relative path of autoloaded component
+
+```php
+$autoloader->getRelativePath('Http/assets.php');
+
+// 'app/Http/assets.php'
+```
+
+### Getting path of autoloaded component
+
+```php
+$autoloader->getRelativePath('Http/assets.php');
+
+// 'website/directory/app/Http/assets.php'
+```

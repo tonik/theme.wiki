@@ -26,7 +26,7 @@ use function App\Theme\theme;
 $config = theme('config');
 $config = theme()->get('config');
 
-// $config: class Tonik\Gin\Config()
+// $config: class Tonik\Gin\Foundation\Config()
 ```
 
 ---
@@ -35,14 +35,14 @@ $config = theme()->get('config');
 
 Alias function for resolving theme configuration defined in `config/app.php` file.
 
-The argumentless call will give you an instance of `Tonik\Gin\Config` class which implement the `ArrayAccess` interface so you can iterate on it as on standard array. Learn more in [Config documentation]().
+The argumentless call will give you an instance of `Tonik\Gin\Foundation\Config` class which implement the `ArrayAccess` interface so you can iterate on it as on standard array. Learn more in [Config documentation]().
 
 ```php
 use function App\Theme\config;
 
 $config = config();
 
-// $config: class Tonik\Gin\Config(['textdomain' => 'textdomain-slug'])
+// $config: class Tonik\Gin\Foundation\Config(['textdomain' => 'textdomain-slug'])
 ```
 
 You can also resolve direct configuration values. Simply run `config` function with entry key as an argument.
@@ -94,14 +94,14 @@ template(['partials/button', 'input'], ['title' => 'Click me']);
 
 #### `asset()`
 
-Return an instance of `Tonik\Gin\Asset` class and gives you the ability to pull information like directory or URL of passed asset. More comprehensive description in [Asset documentation]().
+Return an instance of `Tonik\Gin\Asset\Asset` class and gives you the ability to pull information like directory or URL of passed asset. More comprehensive description in [Asset documentation]().
 
 ```php
 use function App\Theme\asset;
 
 $asset = asset('css/app.css');
 
-// $asset: class Tonik\Gin\Asset()
+// $asset: class Tonik\Gin\Asset\Asset()
 ```
 
 ---

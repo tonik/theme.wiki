@@ -2,6 +2,8 @@ Starter provides a variety of global "helper" functions. They facilitate the use
 
 All helpers should be stored in `app/helpers.php` file. Feel free to define your own functions in here.
 
+---
+
 #### `theme()`
 
 Helper function for accessing global Theme Service Container. Read more about usage in [Service Container]() documentation.
@@ -26,6 +28,8 @@ $config = theme()->get('config');
 
 // $config: class Tonik\Gin\Config()
 ```
+
+---
 
 #### `config()`
 
@@ -52,6 +56,8 @@ $textdomain = config()['textdomain'];
 
 // $textdomain: 'textdomain-slug'
 ```
+
+---
 
 #### `template()`
 
@@ -84,6 +90,8 @@ template(['partials/button', 'input'], ['title' => 'Click me']);
 // Outputs: <input type="submit" value="Click me">
 ```
 
+---
+
 #### `asset()`
 
 Return an instance of `Tonik\Gin\Asset` class and gives you the ability to pull information like directory or URL of passed asset. More comprehensive description in [Asset documentation]().
@@ -95,6 +103,8 @@ $asset = asset('css/app.css');
 
 // $asset: class Tonik\Gin\Asset()
 ```
+
+---
 
 #### `asset_path()`
 

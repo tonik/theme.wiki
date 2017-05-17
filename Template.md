@@ -43,10 +43,16 @@ $template->getPath();
 
 ### Rendering template
 
+```html
+<button>Click me!</button>
+```
 ```php
 $template->render();
 ```
 
+```html
+<button><?= $title =></button>
+```
 ```php
 $template->render(['title' => 'Click me']);
 ```

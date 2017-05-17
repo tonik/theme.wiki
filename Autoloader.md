@@ -2,7 +2,7 @@ The `Tonik\Gin\Foundation\Autoloader` class helps with autoloading theme compone
 
 ## Usage
 
-#### Initializing asset
+#### Initializing autoloader
 
 ```php
 use Tonik\Gin\Foundation\Config;

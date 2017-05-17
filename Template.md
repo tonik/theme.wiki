@@ -2,7 +2,7 @@ The `Tonik\Gin\Template\Template` class provides a fluent API for working with t
 
 ## Usage
 
-#### Initializing template
+### Initializing template
 
 ```php
 use Tonik\Gin\Template\Template;
@@ -22,5 +22,31 @@ $config = new Config([
 
 $template = new Template($config);
 
-$template->setFile('partials/button');
+$template->setFile('button');
 ``` 
+
+### Getting template relative path
+
+```php
+$template->getRelativePath();
+
+// 'resources/templates/button.tpl.php'
+```
+
+### Getting template directory path
+
+```php
+$template->getPath();
+
+// 'website/directory/resources/templates/button.tpl.php'
+```
+
+### Rendering template
+
+```php
+$template->render();
+```
+
+```php
+$template->render(['title' => 'Click me']);
+```

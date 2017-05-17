@@ -24,10 +24,12 @@ $template = new Template($config);
 ``` 
 
 ```php
+// resources/templates/content.tpl.php
 $template->setFile('content');
 ```
 
 ```php
+// resources/templates/content-empty.tpl.php
 $template->setFile(['content', 'empty']);
 ```
 

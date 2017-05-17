@@ -32,6 +32,7 @@
 
 # Extending
 - [Integrating Advanced Custom Fields](//github.com/tonik/tonik/wiki/Integrating-Advanced-Custom-Fields)
+- [Debugging with Debug Bar](//github.com/tonik/tonik/wiki/Debugging-with-Debug-Bar)
 
 # Architecture
 - [Asset](//github.com/tonik/tonik/wiki/Asset)

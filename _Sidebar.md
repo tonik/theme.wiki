@@ -5,7 +5,6 @@
 - [Deployment](//github.com/tonik/tonik/wiki/Deployment)
 
 # Architecture
-- [Directory structure](//github.com/tonik/tonik/wiki/Directory-structure)
 - [Asset](//github.com/tonik/tonik/wiki/Asset)
 - [Config](//github.com/tonik/tonik/wiki/Config)
 - [Template](//github.com/tonik/tonik/wiki/Template)
@@ -13,6 +12,7 @@
 - [Service Container](//github.com/tonik/tonik/wiki/Service-Container)
 
 # Basics
+- [Directory structure](//github.com/tonik/tonik/wiki/Directory-structure)
 - [Creating theme templates](//github.com/tonik/tonik/wiki/Creating-theme-templates)
 - [Autoloading theme components](//github.com/tonik/tonik/wiki/Autoloading-theme-components)
 - [Helper functions](//github.com/tonik/tonik/wiki/Helper-functions)

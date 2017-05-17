@@ -4,13 +4,6 @@
 - [Development](//github.com/tonik/tonik/wiki/Development)
 - [Deployment](//github.com/tonik/tonik/wiki/Deployment)
 
-# Architecture
-- [Asset](//github.com/tonik/tonik/wiki/Asset)
-- [Config](//github.com/tonik/tonik/wiki/Config)
-- [Template](//github.com/tonik/tonik/wiki/Template)
-- [Autoloader](//github.com/tonik/tonik/wiki/Autoloader)
-- [Service Container](//github.com/tonik/tonik/wiki/Service-Container)
-
 # Basics
 - [Directory structure](//github.com/tonik/tonik/wiki/Directory-structure)
 - [Using service container](//github.com/tonik/tonik/wiki/Using-service-container)
@@ -39,3 +32,10 @@
 
 # Extending
 - [Integrating Advanced Custom Fields](//github.com/tonik/tonik/wiki/Integrating-Advanced-Custom-Fields)
+
+# Architecture
+- [Asset](//github.com/tonik/tonik/wiki/Asset)
+- [Config](//github.com/tonik/tonik/wiki/Config)
+- [Template](//github.com/tonik/tonik/wiki/Template)
+- [Autoloader](//github.com/tonik/tonik/wiki/Autoloader)
+- [Service Container](//github.com/tonik/tonik/wiki/Service-Container)

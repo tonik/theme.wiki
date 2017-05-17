@@ -24,7 +24,6 @@ You can easily resolve services from the container by calling `theme($key)` func
 use function App\Theme\theme;
 
 $config = theme('config');
-$config = theme()->get('config');
 
 // $config: class Tonik\Gin\Foundation\Config()
 ```

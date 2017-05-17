@@ -9,7 +9,7 @@ use Tonik\Gin\Foundation\Config;
 
 $config = new Config(['textdomain' => 'theme-textdomain']);
 
-// $config: class Tonik\Gin\Foundation\Config(['textdomain' => 'theme-textdomain'])
+// $config: class Tonik\Gin\Foundation\Config()
 ``` 
 
 #### Getting all configuration values

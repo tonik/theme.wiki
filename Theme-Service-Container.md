@@ -2,7 +2,7 @@ The `Tonik\Gin\Foundation\Theme` class is a backbone of the theme and fulfills t
 
 ## Usage
 
-### Initializing autoloader
+### Initializing theme container
 
 ```php
 use Tonik\Gin\Foundation\Theme;

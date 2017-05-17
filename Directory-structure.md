@@ -1,13 +1,3 @@
-## Stylesheets
-
-## Scripts
-
-## Fonts
-
-## Images
-
-## Directories and Files Structure
-
 This starter theme introduces "easy to follow" folder structure, which enforces to divide your theme logic into separate files.
 
 ```
@@ -55,3 +45,12 @@ themes                              # — Root of your theme
     ├── screenshot.png              # — Theme screenshot image
     ├── style.css                   # — Theme details information (don't write any CSS declarations in here)
 ```
+
+## Stylesheets
+
+## Scripts
+
+## Fonts
+
+## Images
+

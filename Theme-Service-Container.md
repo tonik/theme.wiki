@@ -5,20 +5,7 @@ The `Tonik\Gin\Foundation\Theme` class is a backbone of the theme and fulfills t
 ### Initializing autoloader
 
 ```php
-use Tonik\Gin\Foundation\Config;
-use Tonik\Gin\Foundation\Autoloader;
+use Tonik\Gin\Foundation\Theme;
 
-$config = new Config([
-    'paths' => [
-        'directory' => get_template_directory(),
-    ],
-    'directories' => [
-        'app' => 'app',
-    ],
-    'autoload' => [
-        'Http/assets.php',
-    ]
-]);
-
-$autoloader = new Autoloader($config);
+$theme = new Theme();
 ``` 

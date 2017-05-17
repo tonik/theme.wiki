@@ -23,10 +23,10 @@ $config = new Config([
 $autoloader = new Autoloader($config);
 ``` 
 
-### Registering autoloader and requiring listed components
+### Requiring components listed to autoload
 
 ```php
-$autoloader->register();
+$autoloader->load();
 ```
 
 ### Getting relative path of autoloaded component

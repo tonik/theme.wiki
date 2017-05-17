@@ -21,16 +21,22 @@ $config = new Config([
 ]);
 
 $template = new Template($config);
-
-$template->setFile('button');
 ``` 
+
+```php
+$template->setFile('content');
+```
+
+```php
+$template->setFile(['content', 'empty']);
+```
 
 ### Getting template relative path
 
 ```php
 $template->getRelativePath();
 
-// 'resources/templates/button.tpl.php'
+// 'resources/templates/content.tpl.php'
 ```
 
 ### Getting template directory path
@@ -44,17 +50,17 @@ $template->getPath();
 ### Rendering template
 
 ```html
-<!-- @ resources/templates/button.tpl.php -->
-<button>Click me!</button>
+<!-- @ resources/templates/content.tpl.php -->
+<main>Lorem ipsum.</main>
 ```
 ```php
 $template->render();
 ```
 
 ```html
-<!-- @ resources/templates/button.tpl.php -->
-<button><?= $title =></button>
+<!-- @ resources/templates/content.tpl.php -->
+<main><?= $title =></main>
 ```
 ```php
-$template->render(['title' => 'Click me']);
+$template->render(['text' => 'Lorem ipsum.']);
 ```

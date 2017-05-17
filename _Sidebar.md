@@ -13,6 +13,7 @@
 - [Service Container](//github.com/tonik/tonik/wiki/Service-Container)
 
 # Basics
+- [Autoloading theme components](//github.com/tonik/tonik/wiki/Autoloading-theme-components)
 - [Helper functions](//github.com/tonik/tonik/wiki/Helper-functions)
 - [Handling translations](//github.com/tonik/tonik/wiki/Handling-translations)
 

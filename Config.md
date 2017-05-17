@@ -16,6 +16,7 @@ $config = new Config(['textdomain' => 'theme-textdomain']);
 
 ```php
 $config->all();
+(array) $config;
 
 // ['textdomain' => 'theme-textdomain']
 ```
@@ -24,6 +25,7 @@ $config->all();
 
 ```php
 $config->get('textdomain');
+$config['textdomain'];
 
 // 'theme-textdomain'
 ```
@@ -32,6 +34,7 @@ $config->get('textdomain');
 
 ```php
 $config->set('textdomain', 'new-textdomain');
+$config['textdomain'] = 'new-textdomain';
 
 // ['textdomain' => 'new-textdomain']
 ```
@@ -39,6 +42,9 @@ $config->set('textdomain', 'new-textdomain');
 #### Checking whether there an entry in configuration
 
 ```php
-$config->has('textdomain'); // true
-$config->has('missing');    // false
+$config->has('textdomain');   // true
+$config->has('missing');      // false
+
+isset($config['textdomain']); // true
+isset($config['missing']);    // false
 ```

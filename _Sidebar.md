@@ -5,7 +5,6 @@
 - [Deployment](//github.com/tonik/tonik/wiki/Deployment)
 
 # Architecture
-- [CLI](//github.com/tonik/tonik/wiki/CLI)
 - [Directory structure](//github.com/tonik/tonik/wiki/Directory-structure)
 - [Asset](//github.com/tonik/tonik/wiki/Asset)
 - [Config](//github.com/tonik/tonik/wiki/Config)

@@ -47,18 +47,18 @@ $autoloader->getRelativePath('Http/assets.php');
 
 ## Hooks
 
-#### `tonik\gin\autoloader\before_load`
+#### `tonik/gin/autoloader/before_load`
 
 ```php
-add_action('tonik\gin\autoloader\before_load', function() {
+add_action('tonik/gin/autoloader/before_load', function() {
   // logic fired before requiring listet components
 });
 ```
 
-#### `tonik\gin\autoloader\after_load`
+#### `tonik/gin/autoloader/after_load`
 
 ```php
-add_action('tonik\gin\autoloader\after_load', function() {
+add_action('tonik/gin/autoloader/after_load', function() {
   // logic fired after requiring listet components
 });
 ```

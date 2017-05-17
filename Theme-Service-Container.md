@@ -15,16 +15,15 @@ $theme = new Theme();
 #### Binding values
 
 ```php
-$theme
+$theme->bind('service', 'value');
 ``` 
 
-#### Binding instances and values
+#### Binding instances
 
 ```php
 use Tonik\Gin\Foundation\Config;
 
-$theme->bind('service.instance', new Config());
-$theme->bind('service.value', 'value');
+$theme->bind('service', new Config());
 ``` 
 
 #### Binding closures
@@ -32,7 +31,7 @@ $theme->bind('service.value', 'value');
 ```php
 use Tonik\Gin\Foundation\Config;
 
-$theme->bind('service.closure', function () {
+$theme->bind('service', function () {
     return 'closure';
 });
 ```
@@ -40,5 +39,5 @@ $theme->bind('service.closure', function () {
 ### Resolving services from the container
 
 ```php
-$theme->get('service.name');
+$theme->get('service');
 ``` 

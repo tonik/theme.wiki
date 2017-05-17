@@ -15,10 +15,6 @@ $config = new Config(['textdomain' => 'theme-textdomain']);
 #### Getting all configuration values
 
 ```php
-use Tonik\Gin\Foundation\Config;
-
-$config = new Config(['textdomain' => 'theme-textdomain']);
-
 $config->all();
 
 // ['textdomain' => 'theme-textdomain']
@@ -27,10 +23,6 @@ $config->all();
 #### Getting single configuration values
 
 ```php
-use Tonik\Gin\Foundation\Config;
-
-$config = new Config(['textdomain' => 'theme-textdomain']);
-
 $config->get('textdomain');
 
 // 'theme-textdomain'
@@ -39,10 +31,6 @@ $config->get('textdomain');
 #### Setting single configuration values
 
 ```php
-use Tonik\Gin\Foundation\Config;
-
-$config = new Config(['textdomain' => 'theme-textdomain']);
-
 $config->set('textdomain', 'new-textdomain');
 
 // ['textdomain' => 'new-textdomain']
@@ -51,10 +39,6 @@ $config->set('textdomain', 'new-textdomain');
 #### Checking whether there an entry in configuration
 
 ```php
-use Tonik\Gin\Foundation\Config;
-
-$config = new Config(['textdomain' => 'theme-textdomain']);
-
 $config->has('textdomain'); // true
 $config->has('missing');    // false
 ```

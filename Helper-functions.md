@@ -1,6 +1,6 @@
 Starter provides a variety of global "helper" functions. They facilitate the use of starter foundation modules and functionalities. You can reach for them at any moment inside your theme components.
 
-All helper functions should be stored in `app/helpers.php` file. Feel free to define your own functions in here.
+All helper functions should be stored in `app/helpers.php` file. Feel free to define your own functions in there.
 
 ---
 

@@ -21,16 +21,12 @@ $theme->bind('service', 'value');
 #### Binding instances
 
 ```php
-use Tonik\Gin\Foundation\Config;
-
 $theme->bind('service', new Config());
 ``` 
 
 #### Binding closures
 
 ```php
-use Tonik\Gin\Foundation\Config;
-
 $theme->bind('service', function () {
     return 'closure';
 });

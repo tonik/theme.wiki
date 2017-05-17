@@ -20,5 +20,7 @@ $config = new Config([
     ]
 ]);
 
-// $config: class Tonik\Gin\Foundation\Config()
+$template = new Template($config);
+
+$template->setFile('partials/button');
 ``` 

@@ -13,6 +13,7 @@
 
 # Basics
 - [Directory structure](//github.com/tonik/tonik/wiki/Directory-structure)
+- [Using service container](//github.com/tonik/tonik/wiki/Using-service-container)
 - [Creating theme templates](//github.com/tonik/tonik/wiki/Creating-theme-templates)
 - [Autoloading theme components](//github.com/tonik/tonik/wiki/Autoloading-theme-components)
 - [Helper functions](//github.com/tonik/tonik/wiki/Helper-functions)

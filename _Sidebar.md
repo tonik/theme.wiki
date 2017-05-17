@@ -38,4 +38,4 @@
 - [Config](//github.com/tonik/tonik/wiki/Config)
 - [Template](//github.com/tonik/tonik/wiki/Template)
 - [Autoloader](//github.com/tonik/tonik/wiki/Autoloader)
-- [Service Container](//github.com/tonik/tonik/wiki/Service-Container)
+- [Theme Service Container](//github.com/tonik/tonik/wiki/Theme-Service-Container)

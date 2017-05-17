@@ -1,8 +1,6 @@
 The `Tonik\Gin\Foundation\Config` class provides a simple way for creating flexible data collections. It implements the `ArrayAccess` interface so you can iterate on it as on standard array.
 
-> It's recommended to use [`config()`](//github.com/tonik/tonik/wiki/Helper-functions) helper function for accessing theme configuration.
-
-## Usage
+## API
 
 #### Creating config
 

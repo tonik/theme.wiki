@@ -4,6 +4,8 @@ The `Tonik\Gin\Foundation\Autoloader` class helps with autoloading theme compone
 
 ### Initializing autoloader
 
+Autoloader class requires `` instance of `Tonik\Gin\Foundation\Config` to be injected with setup `paths`, `directories` and `autoload` properties. The `autoload` option should include list of component relative to the `app/` directory paths.
+
 ```php
 use Tonik\Gin\Foundation\Config;
 use Tonik\Gin\Foundation\Autoloader;
@@ -25,11 +27,15 @@ $autoloader = new Autoloader($config);
 
 ### Requiring components listed to autoload
 
+To autoload listed component simply call `load` method. This will `require_once` all listed files.
+
 ```php
 $autoloader->load();
 ```
 
 ### Getting relative path of autoloaded component
+
+Gets path of specified component relatively to the project `app` directory.
 
 ```php
 $autoloader->getRelativePath('Http/assets.php');
@@ -39,8 +45,10 @@ $autoloader->getRelativePath('Http/assets.php');
 
 ### Getting path of autoloaded component
 
+Gets full directory path to the component file on your server.
+
 ```php
-$autoloader->getRelativePath('Http/assets.php');
+$autoloader->getPath('Http/assets.php');
 
 // 'website/directory/app/Http/assets.php'
 ```

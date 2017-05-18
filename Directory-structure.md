@@ -48,7 +48,11 @@ themes                              # — Root of your theme
 
 ## App
 
+General folder for components of your theme. All of the autoloaded files of your theme will be stored in this directory. Folder structure inside is not rigid, feel free to adjust it to your liking.
+
 ## Bootstrap
+
+This directory contains all files which are called when a theme is bootstrapped. They look for required dependencies and initializing theme itself.
 
 ## Build
 

@@ -4,6 +4,8 @@ The `Tonik\Gin\Template\Template` class provides a fluent API for working with t
 
 ### Initializing template
 
+Template class requires the `Tonik\Gin\Foundation\Config` instance to be injected with `templates`, `paths` and `directories` properties setup.
+
 ```php
 use Tonik\Gin\Template\Template;
 use Tonik\Gin\Foundation\Config;

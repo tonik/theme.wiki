@@ -72,3 +72,5 @@ The `config` directory stores all of your theme's configuration files. You will 
 - `languages/` - 
 
 ### `public/`
+
+This directory contains all your compiled and optimized assets such as images, scripts, and stylesheets. It is important to remember that this directory is removed entirely before each build, so you should not make changes in files inside this folder.

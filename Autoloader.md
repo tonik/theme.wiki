@@ -59,7 +59,7 @@ $autoloader->getPath('Http/assets.php');
 
 ```php
 add_action('tonik/gin/autoloader/before_load', function() {
-  // logic fired before requiring listet components
+  // logic fired before requiring listed components
 });
 ```
 
@@ -67,6 +67,6 @@ add_action('tonik/gin/autoloader/before_load', function() {
 
 ```php
 add_action('tonik/gin/autoloader/after_load', function() {
-  // logic fired after requiring listet components
+  // logic fired after requiring listed components
 });
 ```

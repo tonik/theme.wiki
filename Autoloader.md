@@ -57,16 +57,20 @@ $autoloader->getPath('Http/assets.php');
 
 #### `tonik/gin/autoloader/before_load`
 
+Fires before requiring listed files by autoloader.
+
 ```php
 add_action('tonik/gin/autoloader/before_load', function() {
-  // logic fired before requiring listed components
+  // logic
 });
 ```
 
 #### `tonik/gin/autoloader/after_load`
 
+Fires after requiring listed files by autoloader.
+
 ```php
 add_action('tonik/gin/autoloader/after_load', function() {
-  // logic fired after requiring listed components
+  // logic
 });
 ```

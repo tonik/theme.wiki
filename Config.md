@@ -4,7 +4,7 @@ The `Tonik\Gin\Foundation\Config` class provides a simple way for creating flexi
 
 #### Initializing config
 
-Pass an array of configuration options on class initialization. 
+Pass an array of options on class initialization. 
 
 ```php
 use Tonik\Gin\Foundation\Config;

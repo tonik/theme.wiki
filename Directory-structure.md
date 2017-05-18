@@ -52,11 +52,15 @@ General folder for components of your theme. All of the autoloaded files of your
 
 ### `bootstrap/`
 
-This directory contains all files which are called when a theme is bootstrapped. They look for required dependencies and initializing theme itself.
+This directory contains all files which are called when a theme is bootstrapped. They look for required dependencies and initializing theme itself. You probably do not need to change anything here.
 
 ### `build/`
 
+Includes all procedures of theme builder i.e. Webpack configuration and rules files which determines how theme's front-end is compiled.
+
 ### `config/`
+
+The `config` directory stores all of your theme's configuration files. You will find here configurations for both theme and builder.
 
 ### `resources/`
 

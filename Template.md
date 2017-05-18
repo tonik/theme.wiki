@@ -85,6 +85,8 @@ $template->render(['text' => 'Lorem ipsum.']);
 
 #### `tonik/gin/template/filename`
 
+Allows for changing filenames of templates on rendering run.
+
 ```php
 add_filter('tonik/gin/template/filename', function($name) {
     if ($name === 'button.php') {
@@ -93,7 +95,9 @@ add_filter('tonik/gin/template/filename', function($name) {
 });
 ```
 
-#### `tonik/gin/template/context/{path}`
+#### `tonik/gin/template/context/{template}`
+
+Filter for changing values of passed context of a specified template on rendering. The `{template}` section is dynamic and should take the value of a template relative path in `resources/templates` directory.
 
 ```php
 add_filter('tonik/gin/template/context/button.php', function($context) {

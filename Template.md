@@ -80,3 +80,27 @@ Of course, you can pass various data to the template with an associative array a
 ```php
 $template->render(['text' => 'Lorem ipsum.']);
 ```
+
+## Filters
+
+#### `tonik/gin/template/filename`
+
+```php
+add_filter('tonik/gin/template/filename', function($name) {
+    if ($name === 'button.php') {
+       return 'button-changed.php';
+    }
+});
+```
+
+#### `tonik/gin/template/context/{path}`
+
+Fires after requiring listed files by autoloader.
+
+```php
+add_filter('tonik/gin/template/context/button.php', function($context) {
+    $context['title'] = 'New title!';
+
+    return $context;
+});
+```

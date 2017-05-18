@@ -46,11 +46,16 @@ themes                              # — Root of your theme
     ├── style.css                   # — Theme details information (don't write any CSS declarations in here)
 ```
 
-## Stylesheets
+## Resources
 
-## Scripts
 
-## Fonts
 
-## Images
+#### `resources/sass`
 
+#### `resources/js`
+
+#### `resources/fonts`
+
+#### `resources/images`
+
+## Public

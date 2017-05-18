@@ -53,7 +53,7 @@ $autoloader->getPath('Http/assets.php');
 // 'website/directory/app/Http/assets.php'
 ```
 
-## Hooks
+## Actions
 
 #### `tonik/gin/autoloader/before_load`
 

@@ -46,9 +46,15 @@ themes                              # — Root of your theme
     ├── style.css                   # — Theme details information (don't write any CSS declarations in here)
 ```
 
+## App
+
+## Bootstrap
+
+## Build
+
+## Config
+
 ## Resources
-
-
 
 #### `resources/sass`
 

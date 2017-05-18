@@ -64,12 +64,15 @@ The `config` directory stores all of your theme's configuration files. You will 
 
 ### `resources/`
 
-- `assets/sass/` - 
-- `assets/js/` - 
-- `assets/fonts/` - 
-- `assets/images/` - 
-- `templates/` - 
-- `languages/` - 
+The resources directory includes your templates as well as un-compiled assets like SASS, or JavaScript. You will  
+ also find here language files.
+
+- `assets/sass/` - Un-compiled sass styles
+- `assets/js/` - Un-compiled scripts
+- `assets/fonts/` - font files
+- `assets/images/` - static images
+- `templates/` - `.tpl.php` template files
+- `languages/` - `.po` and `.mo` translation files
 
 ### `public/`
 

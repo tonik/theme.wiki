@@ -4,7 +4,7 @@ The `Tonik\Gin\Foundation\Autoloader` class helps with autoloading theme compone
 
 ### Initializing autoloader
 
-Autoloader class requires `` instance of `Tonik\Gin\Foundation\Config` to be injected with setup `paths`, `directories` and `autoload` properties. The `autoload` option should include list of component relative to the `app/` directory paths.
+Autoloader class requires instance of `Tonik\Gin\Foundation\Config` to be injected with setup `paths`, `directories` and `autoload` properties. The `autoload` option should include list of component relative to the `app/` directory paths.
 
 ```php
 use Tonik\Gin\Foundation\Config;

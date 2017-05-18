@@ -41,6 +41,8 @@ $template->setFile(['content', 'empty']);
 
 ### Getting template relative path
 
+Gets template path relatively to the project root directory.
+
 ```php
 $template->getRelativePath();
 
@@ -48,6 +50,8 @@ $template->getRelativePath();
 ```
 
 ### Getting template directory path
+
+Gets full directory path to the template on your server.
 
 ```php
 $template->getPath();

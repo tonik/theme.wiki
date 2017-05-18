@@ -61,6 +61,8 @@ $template->getPath();
 
 ### Rendering template
 
+A template can be outputted with `render` method.
+
 ```html
 <!-- @ resources/templates/content.tpl.php -->
 <main>Lorem ipsum.</main>
@@ -68,6 +70,8 @@ $template->getPath();
 ```php
 $template->render();
 ```
+
+Of course, you can pass various data to the template with an associative array as the method argument. Key will become a variable name.
 
 ```html
 <!-- @ resources/templates/content.tpl.php -->

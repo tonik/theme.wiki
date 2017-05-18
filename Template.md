@@ -28,6 +28,8 @@ $template = new Template($config);
 $template->setFile('content');
 ```
 
+By passing an array of two names, you can render variance of the template. This mechanism is borrowed directly form [`get_template_part()`](https://developer.wordpress.org/reference/functions/get_template_part/) function. Visit codex form more details.
+
 ```php
 // resources/templates/content-empty.tpl.php
 $template->setFile(['content', 'empty']);

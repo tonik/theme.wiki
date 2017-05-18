@@ -1,4 +1,4 @@
-This starter theme introduces "easy to follow" folder structure, which enforces to divide your theme logic into separate files.
+This starter theme introduces "easy to follow" folder structure, which enforces to divide your theme logic into separate files. For quick overview take a look at the structure tree bellow.
 
 ```
 themes                              # — Root of your theme

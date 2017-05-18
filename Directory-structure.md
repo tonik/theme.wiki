@@ -46,26 +46,23 @@ themes                              # — Root of your theme
     ├── style.css                   # — Theme details information (don't write any CSS declarations in here)
 ```
 
-## App
+### `app/`
 
 General folder for components of your theme. All of the autoloaded files of your theme will be stored in this directory. Folder structure inside is not rigid, feel free to adjust it to your liking.
 
-## Bootstrap
+### `bootstrap/`
 
 This directory contains all files which are called when a theme is bootstrapped. They look for required dependencies and initializing theme itself.
 
-## Build
+### `build/`
 
-## Config
+### `config/`
 
-## Resources
+### `resources/`
 
-#### `resources/sass`
+- `resources/sass/`
+- `resources/js/`
+- `resources/fonts/`
+- `resources/images/`
 
-#### `resources/js`
-
-#### `resources/fonts`
-
-#### `resources/images`
-
-## Public
+### `public/`

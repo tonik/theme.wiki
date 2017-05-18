@@ -40,6 +40,8 @@ $theme->bind('service', function () {
 
 ### Resolving services from the container
 
+Run `get` method with service name as an argument to resolve previously bounded value out of the container.
+
 ```php
 $theme->get('service');
 ``` 

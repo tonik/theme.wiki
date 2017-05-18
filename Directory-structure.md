@@ -64,9 +64,11 @@ The `config` directory stores all of your theme's configuration files. You will 
 
 ### `resources/`
 
-- `resources/sass/`
-- `resources/js/`
-- `resources/fonts/`
-- `resources/images/`
+- `assets/sass/` - 
+- `assets/js/` - 
+- `assets/fonts/` - 
+- `assets/images/` - 
+- `templates/` - 
+- `languages/` - 
 
 ### `public/`

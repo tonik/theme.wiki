@@ -32,7 +32,7 @@ Now you can set template file path as relative to the `resources/templates` dire
 $template->setFile('content');
 ```
 
-By passing an array of two names, you can set variance of the template. This mechanism is borrowed directly form [`get_template_part()`](https://developer.wordpress.org/reference/functions/get_template_part/) function. Visit codex form more details.
+By passing an array of two names, you can set variance of the template. This mechanism is borrowed directly form [`get_template_part()`](https://developer.wordpress.org/reference/functions/get_template_part/) function. Visit codex for more details.
 
 ```php
 // resources/templates/content-empty.tpl.php

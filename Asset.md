@@ -4,6 +4,8 @@ The `Tonik\Gin\Asset\Asset` class provides simple API for retrieving information
 
 #### Initializing asset
 
+Asset requires the `Tonik\Gin\Foundation\Config` class to be injected with `paths` and `directories` properties set up.
+
 ```php
 use Tonik\Gin\Asset\Asset;
 use Tonik\Gin\Foundation\Config;
@@ -22,11 +24,15 @@ $config = new Config([
 $asset = new Asset($config);
 ``` 
 
+Now, you can set a path to the file you are looking for. This path should be relative to the `public` directory.
+
 ```php
 $asset->setFile('js/app.js');
 ```
 
 #### Getting asset relative path
+
+Gets asset path relatively to the project root directory.
 
 ```php
 $asset->getRelativePath();
@@ -36,6 +42,8 @@ $asset->getRelativePath();
 
 #### Getting asset URI
 
+Gets URI to the asset on your server.
+
 ```php
 $asset->getUri();
 
@@ -44,6 +52,8 @@ $asset->getUri();
 
 #### Getting asset path
 
+Gets full directory path to the asset on your server.
+
 ```php
 $asset->getPath();
 
@@ -51,6 +61,8 @@ $asset->getPath();
 ```
 
 #### Checking if asset file exist
+
+You can check if asset file actually exists with `fileExist` method.
 
 ```php
 $asset->fileExists();

@@ -95,8 +95,6 @@ add_filter('tonik/gin/template/filename', function($name) {
 
 #### `tonik/gin/template/context/{path}`
 
-Fires after requiring listed files by autoloader.
-
 ```php
 add_filter('tonik/gin/template/context/button.php', function($context) {
     $context['title'] = 'New title!';

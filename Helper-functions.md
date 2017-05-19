@@ -28,6 +28,12 @@ $config = theme('config');
 // $config: class Tonik\Gin\Foundation\Config()
 ```
 
+You can pass arguments to the service closure as the second parameter.
+
+```php
+theme('config', ['key' => 'value']);
+```
+
 ---
 
 #### `config()`

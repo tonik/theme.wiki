@@ -15,11 +15,21 @@ $theme = new Theme;
 To bind a value inside container simply call `bind` or `factory` method with a binding name as the first parameter. The second argument should be a closure which returns desired value.  
 
 ```php
-use Tonik\Gin\Foundation\Config;
-
 $theme->bind('basic', function() {
     return 'value';
 });
+```
+
+Inside closure callback, you have access to the two parameters. First is an instance of `Tonik\Gin\Foundation\Theme`, second are variables passed on service resolving.
+
+```php
+$theme->bind('basic/parameters', function(Theme $theme, $parameters) {
+    // $theme: class Tonik\Gin\Foundation\Theme
+    // $parameters: ['key' => 'value']
+});
+
+// Resolve service with parameters.
+$theme->get('basic/parameters', ['key' => 'value']);
 ```
 
 #### Binding singletons
@@ -29,7 +39,7 @@ Use `bind` method to create singleton service. You will receive the same instanc
 ```php
 use Tonik\Gin\Foundation\Config;
 
-$theme->bind('singleton', function(Theme $theme) {
+$theme->bind('singleton', function() {
     return new Config(['option' => 'value']);
 });
 ``` 

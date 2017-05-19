@@ -61,3 +61,9 @@ Run `get` method with service name as an argument to resolve previously bounded 
 ```php
 $theme->get('service');
 ``` 
+
+You can also resolve services which are requiring some sort of parameter.
+
+```php
+$theme->get('basic/parameters', ['key' => 'value']);
+```

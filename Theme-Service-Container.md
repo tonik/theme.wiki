@@ -39,7 +39,7 @@ $theme->bind('singleton', function(Theme $theme) {
 The `factory` method allows you to create which returns you a new instance of service on every resolving. 
 
 ```php
-$theme->factory('instance', function () {
+$theme->factory('service', function () {
     return new Config(['option' => 'value']);
 });
 ```

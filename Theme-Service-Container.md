@@ -46,7 +46,7 @@ $theme->bind('singleton', function() {
 
 #### Binding factories
 
-The `factory` method allows you to create which returns you a new instance of service on every resolving. 
+The `factory` method allows you to create service which returns you a new instance of service on every resolving. 
 
 ```php
 $theme->factory('service', function () {

@@ -7,34 +7,40 @@ The `Tonik\Gin\Foundation\Theme` class is a backbone of the theme and fulfills t
 ```php
 use Tonik\Gin\Foundation\Theme;
 
-$theme = new Theme();
+$theme = new Theme;
 ``` 
 
 ### Binding services in the container
 
-#### Binding values
-
-To bind a value inside container simply call `bind` method with a binding name as the first argument. Value will be stored in a container under this name. 
+To bind a value inside container simply call `bind` or `factory` method with a binding name as the first parameter. The second argument should be a closure which returns desired value.  
 
 ```php
-$theme->bind('service', 'value');
+use Tonik\Gin\Foundation\Config;
+
+$theme->bind('basic', function() {
+    return 'value';
+});
+```
+
+#### Binding singletons
+
+Use `bind` method to create singleton service. You will receive the same instance of service every time you resolve it from the container.
+
+```php
+use Tonik\Gin\Foundation\Config;
+
+$theme->bind('singleton', function(Theme $theme) {
+    return new Config(['option' => 'value']);
+});
 ``` 
 
-#### Binding instances
+#### Binding factories
 
-Of course, you can also bind instances of the classes. 
-
-```php
-$theme->bind('service', new Config());
-``` 
-
-#### Binding closures
-
-Give anonymous functions to create a lazy binding. Closure bindings are executed only when resolving from the container.
+The `factory` method allows you to create which returns you a new instance of service on every resolving. 
 
 ```php
-$theme->bind('service', function () {
-    return 'closure';
+$theme->factory('instance', function () {
+    return new Config(['option' => 'value']);
 });
 ```
 

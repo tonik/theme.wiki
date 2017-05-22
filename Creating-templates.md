@@ -28,17 +28,21 @@ You may also customize files extension. By default, it is `.tpl.php`, however fe
 
 ### Rendering theme's single post view with help of hooks
 
+Start with creating a template view for a single post. It is a standard loop with our custom `theme/single/content` action inside. Later, we will hook up to that action and render the content of a post.
+
 ```html
 <!-- @ resources/templates/single.tpl.php -->
 
 <?php if (have_posts()) : ?>
     <main>
         <?php while (have_posts()) : the_post() ?>
-            <?php do_action('theme/single/content']) ?>
+            <?php do_action('theme/single/content') ?>
         <?php endwhile ?>
     </main>
 <?php endif ?>
 ```
+
+Inside the `single.php` controller file, we will simply render a template created above.
 
 ```php
 // @ single.php
@@ -60,12 +64,14 @@ template('single');
 </article>
 ```
 
+Now, we can hook to a `theme/single/content` action, which are executed inside `single.tpl.php` file, and render previously created template for post content.
+
 ```php
 // @ app/Setup/actions.php
 
 function render_post_content()
 {
-    template(['partials/post/content', get_post_format()]);
+    template('partials/post/content');
 }
 add_action('theme/single/content', 'App\Theme\Setup\render_post_content');
 ```

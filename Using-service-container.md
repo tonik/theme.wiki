@@ -2,6 +2,8 @@
 
 ## Usage
 
+## Use Cases
+
 ### Services for database queries
 
 ```php

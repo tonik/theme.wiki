@@ -84,6 +84,8 @@ $genres = theme('book/genres', ['id' => get_the_ID()]);
 
 ### Services for external API requests
 
+You may also define services which connect to the external resources. Use in pair with transients to achieve the best performance. 
+
 ```php
 namespace App\Theme\Setup;
 
@@ -119,10 +121,14 @@ function bind_api_authorize_service()
 add_action('init', 'App\Theme\Setup\bind_api_authorize_service');
 ```
 
+You should define APIs configuration keys as constants in the `wp-config.php` file.
+
 ```php
 define('CLIENT_ID', 'client-id');
 define('SECRET_KEY', 'secret-key');
 ```
+
+Now, with a simple resolving, you can pull all external API authorization data.
 
 ```php
 $auth = theme('api/auth');

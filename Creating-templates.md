@@ -74,6 +74,8 @@ use function App\Theme\template;
 template('single');
 ```
 
+We can proceed and create a view file for post content.
+
 ```html
 <!-- @ resources/templates/partials/content.tpl.php -->
 

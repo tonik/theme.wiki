@@ -42,7 +42,7 @@ theme('service');
 theme()->get('service');
 ```
 
-## Use Cases
+## Examples
 
 ### Services for database queries
 

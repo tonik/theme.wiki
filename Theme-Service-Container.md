@@ -28,7 +28,7 @@ $theme->bind('basic/parameters', function(Theme $theme, $parameters) {
     // $parameters: ['key' => 'value']
 });
 
-// Resolve service with parameters.
+// Resolve service with parameter.
 $theme->get('basic/parameters', ['key' => 'value']);
 ```
 

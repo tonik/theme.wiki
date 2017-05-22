@@ -36,6 +36,8 @@ add_action('init', 'App\Theme\Setup\bind_service');
 
 #### Reteriving services
 
+After service registration, you can also retrieve it with `theme()` helper function. Pass its name as the first parameter or use `get` method.
+
 ```php
 theme('service');
 

@@ -77,3 +77,9 @@ $theme->has('service');
 ```
 
 ### Removing service from the container
+
+Call `forget` to remove previously bounded service inside of the container.
+
+```php
+$theme->forget('service');
+```

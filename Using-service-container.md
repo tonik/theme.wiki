@@ -9,16 +9,44 @@ It sounds scary, but it is an easy concept. Let's see some examples.
 
 ## Usage
 
-All of your bindings should be defined inside `app/Setup/services.php` file within an `init` hook action.
+All of your bindings should be defined inside `app/Setup/services.php` file.
 It's recommended to use a [`theme()`]() helper function for operating on service container, this gives you the ability to easily access it anywhere in your project components.
 
 > Please, visit the [Theme Service Container documentation](https://github.com/tonik/tonik/wiki/Theme-Service-Container) for a more detailed description about API.
+
+#### Creating services
+
+You should register project bindings within an `init` action hook to make sure everything booted and ready. Before you start, remember to import a proper use statement `use function App\Theme\theme`.
+
+```php
+namespace App\Theme\Setup;
+
+use function App\Theme\theme;
+
+function bind_service()
+{
+    theme()->bind('service', function() {
+        return true;
+    });
+}
+add_action('init', 'App\Theme\Setup\bind_service');
+```
+
+#### Reteriving services
+
+```php
+theme('service');
+
+theme()->get('service');
+```
 
 ## Use Cases
 
 ### Services for database queries
 
 ```php
+namespace App\Theme\Setup;
+
 use function App\Theme\theme;
 use Tonik\Gin\Foundation\Theme;
 
@@ -51,6 +79,8 @@ $genres = theme('book/genres');
 ### Services for external API requests
 
 ```php
+namespace App\Theme\Setup;
+
 use function App\Theme\theme;
 
 /**

@@ -1,5 +1,7 @@
 ## Introduction
 
+Separation of visual layer and application logic was always a problem when developing WordPress themes. The starter offers you some additional tools to solve this problem. Ability to share and pass data between divided templates give you a lot of flexibility.
+
 ## Configuration
 
 By default template files are stored inside `resources/templates` directory. You can control it inside `config/app.php` file and `directories.templates` property.
@@ -10,7 +12,7 @@ By default template files are stored inside `resources/templates` directory. You
 ]
 ```
 
-You may also customize files extension. By default, it is `.tpl.php` however fell free to change it as you like in configuration file and `templates.extension` option.
+You may also customize files extension. By default, it is `.tpl.php`, however fell free to change it as you like in configuration file and `templates.extension` option.
 
 ```php
 'templates' => [
@@ -18,17 +20,13 @@ You may also customize files extension. By default, it is `.tpl.php` however fel
 ]
 ```
 
-## Usage
+## Workflow
 
-## Example
 
-```php
-// @ single.php
 
-use function App\Theme\template;
+## Examples
 
-template('single');
-```
+### Rendering theme's single post view with help of hooks
 
 ```html
 <!-- @ resources/templates/single.tpl.php -->
@@ -40,6 +38,14 @@ template('single');
         <?php endwhile ?>
     </main>
 <?php endif ?>
+```
+
+```php
+// @ single.php
+
+use function App\Theme\template;
+
+template('single');
 ```
 
 ```html

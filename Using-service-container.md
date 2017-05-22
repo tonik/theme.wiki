@@ -62,7 +62,7 @@ function bind_api_authorize_service()
         return json_decode($response['body']);
     });
 }
-add_action('init', 'App\Theme\Setup\api_authorize_service');
+add_action('init', 'App\Theme\Setup\bind_api_authorize_service');
 ```
 
 ```php

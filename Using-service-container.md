@@ -1,0 +1,67 @@
+## Introduction
+
+## Usage
+
+### Services for database queries
+
+```php
+/**
+ * Binds genres of book service to the theme container.
+ *
+ * @return void
+ */
+function bind_genres_of_book_service()
+{
+    /**
+     * Binds service for retrieving genre of the specific book.
+     *
+     * @param int $id  The `id` of the `book` type post
+     * @return \WP_term[]
+     */
+    theme()->bind('book/genres', function ($theme, $args) {
+        return wp_get_post_terms($args['id'], 'book_grene');
+    });
+}
+add_action('init', 'App\Theme\Setup\bind_genres_of_book_service');
+```
+
+```php
+$genres = theme('book/genres');
+```
+
+### Services for external API requests
+
+```php
+/**
+ * Binds service for retriving authorization to API.
+ *
+ * @return void
+ */
+function api_authorize_service()
+{
+    /**
+     * Binds service for retrieving authorization token for API.
+     *
+     * @return array
+     */
+    theme()->bind('api/auth', function () {
+        $response = wp_remote_post("https://api.io/auth", [
+            'body' => [
+                'client_id'  => CLIENT_ID,
+                'secret_key' => SECRET_KEY
+            ]
+        ]);
+        return json_decode($response['body']);
+    });
+}
+add_action('init', 'App\Theme\Setup\api_authorize_service');
+```
+
+```php
+define('CLIENT_ID', 'client-id');
+define('SECRET_KEY', 'secret-key');
+```
+
+```php
+$auth = theme('api/auth');
+```

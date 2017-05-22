@@ -9,6 +9,9 @@ It sounds scary, but it is an easy concept. Let's see some examples.
 
 ## Usage
 
+All of your bindings should be defined inside `app/Setup/services.php` file within an `init` hook action.
+It's recommended to use a [`theme()`]() helper function for operating on service container, this gives you the ability to easily access it anywhere in your project components.
+
 > Please, visit the [Theme Service Container documentation](https://github.com/tonik/tonik/wiki/Theme-Service-Container) for a more detailed description about API.
 
 ## Use Cases

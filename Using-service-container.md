@@ -51,6 +51,7 @@ function api_authorize_service()
                 'secret_key' => SECRET_KEY
             ]
         ]);
+
         return json_decode($response['body']);
     });
 }

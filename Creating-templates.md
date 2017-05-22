@@ -46,7 +46,7 @@ You can expect this output:
 
 ## Examples
 
-Managing templates rendering with hooks it is a great way for creating reusable and easy to use project views.
+Managing templates rendering with hooks it's a great way for creating reusable and easy to maintain a visual layer of your theme.
 
 ### Rendering theme's single post view with help of hooks
 

@@ -46,6 +46,8 @@ You can expect this output:
 
 ## Examples
 
+Managing templates rendering with hooks it is a great way for creating reusable and easy to use project views.
+
 ### Rendering theme's single post view with help of hooks
 
 Start with creating a template view for a single post. It is a standard loop with our custom `theme/single/content` action inside. Later, we will hook up to that action and render the content of a post.

@@ -20,9 +20,29 @@ You may also customize files extension. By default, it is `.tpl.php`, however fe
 ]
 ```
 
-## Workflow
+## Usage
 
+It is recommended to use [`template()`]() helper function to render your project template files. Let's take a look at the introductory example:
 
+#### 1. Create view `.tpl.php` file inside project templates directory.
+
+```html
+<button><?= $title ?></button>
+```
+
+#### 2. Render template with context using a `template()` function.
+
+> Visit the [Helpers functions]() and [Template] documentations for more completed guides.
+
+```php
+template('button', ['title' => 'Click me!']);
+```
+
+You can expect this output:
+
+```html
+<button>Click me!</button>
+```
 
 ## Examples
 

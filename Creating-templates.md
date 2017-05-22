@@ -21,3 +21,45 @@ You may also customize files extension. By default, it is `.tpl.php` however fel
 ## Usage
 
 ## Example
+
+```php
+// @ single.php
+
+use function App\Theme\template;
+
+template('single');
+```
+
+```html
+<!-- @ resources/templates/single.tpl.php -->
+
+<?php if (have_posts()) : ?>
+    <main>
+        <?php while (have_posts()) : the_post() ?>
+            <?php do_action('theme/single/content']) ?>
+        <?php endwhile ?>
+    </main>
+<?php endif ?>
+```
+
+```html
+<!-- @ resources/templates/partials/content.tpl.php -->
+
+<article>
+    <header>
+        <h1><?php the_title() ?></h1>
+    </header>
+
+    <p><?php the_content() ?></p>
+</article>
+```
+
+```php
+// @ app/Setup/actions.php
+
+function render_post_content()
+{
+    template(['partials/post/content', get_post_format()]);
+}
+add_action('theme/single/content', 'App\Theme\Setup\render_post_content');
+```

@@ -46,7 +46,7 @@ theme()->get('service');
 
 ### Services for database queries
 
-Standard binding with `bind` returns the same service on every resolving from a container. It is a great place for fetching your database entries because it gives you a certainty that you are querying your database only once.
+Standard binding with `bind` returns the same service on every resolving. It's a great place for fetching entries from the database because it gives you a certainty that you are querying your database only once.
 
 ```php
 namespace App\Theme\Setup;

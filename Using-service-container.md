@@ -9,7 +9,7 @@ It sounds scary, but it is an easy concept. Let's see some examples.
 
 ## Usage
 
-> Please, visit the [Theme Service Container documentation ] for a more detailed description about API.
+> Please, visit the [Theme Service Container documentation](https://github.com/tonik/tonik/wiki/Theme-Service-Container) for a more detailed description about API.
 
 ## Use Cases
 

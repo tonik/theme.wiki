@@ -44,7 +44,7 @@ use function App\Theme\theme;
  *
  * @return void
  */
-function api_authorize_service()
+function bind_api_authorize_service()
 {
     /**
      * Binds service for retrieving authorization token for API.

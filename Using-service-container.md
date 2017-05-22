@@ -16,9 +16,9 @@ It's recommended to use a [`theme()`]() helper function for operating on service
 
 #### Creating services
 
-You should register your project bindings within a named function which is attached to the `init` action hook. This will give you confidence that everything is booted and ready for binding. 
+You should register your project bindings within a named function which is attached to the `init` action hook. This will give you confidence that everything is booted and ready for binding.
 
-Now, inside hooked function register your service with `theme()` function. Remember to import a proper use statement (`use function App\Theme\theme`).
+Register your service with `theme()` helper inside the hooked function. Remember to import a proper use statement (`use function App\Theme\theme`).
 
 ```php
 namespace App\Theme\Setup;
@@ -45,6 +45,8 @@ theme()->get('service');
 ## Use Cases
 
 ### Services for database queries
+
+Standard binding with `bind` returns the same service on every resolving from a container. It is a great place for fetching your database entries because it gives you a certainty that you are querying your database only once.
 
 ```php
 namespace App\Theme\Setup;
@@ -74,8 +76,10 @@ function bind_genres_of_book_service()
 add_action('init', 'App\Theme\Setup\bind_genres_of_book_service');
 ```
 
+Now, you can simply retrieve genre terms of specific book post anywhere in your project via registered service.
+
 ```php
-$genres = theme('book/genres');
+$genres = theme('book/genres', ['id' => get_the_ID()]);
 ```
 
 ### Services for external API requests
@@ -98,12 +102,16 @@ function bind_api_authorize_service()
      * @return array
      */
     theme()->bind('api/auth', function () {
-        $response = wp_remote_post("https://api.io/auth", [
-            'body' => [
-                'client_id'  => CLIENT_ID,
-                'secret_key' => SECRET_KEY
-            ]
-        ]);
+        if (false === ($response = get_transient('api/auth/response/transient'))) {
+            $response = wp_remote_post("https://api.io/auth", [
+                'body' => [
+                    'client_id'  => CLIENT_ID,
+                    'secret_key' => SECRET_KEY
+                ]
+            ]);
+
+            set_transient('api/auth/response/transient', $response, DAY_IN_SECONDS);
+        }
 
         return json_decode($response['body']);
     });

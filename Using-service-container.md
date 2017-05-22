@@ -18,7 +18,7 @@ It's recommended to use a [`theme()`]() helper function for operating on service
 
 You should register your project bindings within a named function which is attached to the `init` action hook. This will give you confidence that everything is booted and ready for binding. 
 
-Now, inside hooked function register your service with `theme()` helper function. Remember to import a proper function use statement (`use function App\Theme\theme`).
+Now, inside hooked function register your service with `theme()` function. Remember to import a proper function use statement (`use function App\Theme\theme`).
 
 ```php
 namespace App\Theme\Setup;

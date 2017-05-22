@@ -67,3 +67,11 @@ You can also resolve services which are requiring some sort of parameter.
 ```php
 $theme->get('basic/parameters', ['key' => 'value']);
 ```
+
+### Checking for bonded service
+
+You may also want to check if service is already bounded inside the container. Use `has` method and service name as a parameter.
+
+```php
+$theme->has('service');
+```

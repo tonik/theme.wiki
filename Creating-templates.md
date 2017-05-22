@@ -32,7 +32,7 @@ It is recommended to use [`template()`]() helper function to render your project
 
 #### 2. Render template with context using a `template()` function.
 
-> Visit the [Helpers functions]() and [Template] documentations for more completed guides.
+> Visit the [Template]() documentations for more completed API guides.
 
 ```php
 template('button', ['title' => 'Click me!']);

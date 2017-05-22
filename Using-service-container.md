@@ -18,13 +18,13 @@ function bind_genres_of_book_service()
     /**
      * Binds service for retrieving genre of the specific book.
      *
-     * @param \Tonik\Gin\Foundation\Theme $theme
-     * @param int $id  The `id` of the `book` type post
+     * @param \Tonik\Gin\Foundation\Theme $theme  Instance of the service container
+     * @param array $parameters  Parameters passed on service resolving
      *
      * @return \WP_term[]
      */
-    theme()->bind('book/genres', function (Theme $theme, $args) {
-        return wp_get_post_terms($args['id'], 'book_grene');
+    theme()->bind('book/genres', function (Theme $theme, $parameters) {
+        return wp_get_post_terms($parameters['id'], 'book_grene');
     });
 }
 add_action('init', 'App\Theme\Setup\bind_genres_of_book_service');

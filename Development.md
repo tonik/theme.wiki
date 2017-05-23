@@ -10,7 +10,7 @@ Theme uses [NPM](//www.npmjs.com/) as front-end dependency manager and [Composer
 
 [Webpack](https://webpack.js.org/) is used to compile and optimize theme's scripts, stylesheets, and images.
 
-#### Resolving dependences
+#### Resolving dependencies
 
 Before be able to build theme you have to resolve required dependencies.
 

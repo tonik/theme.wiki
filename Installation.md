@@ -4,7 +4,7 @@ Tonik Starter Theme uses [Composer](https://getcomposer.org/) and [NPM](https://
 
 ## Dependencies
 
-A starter has a few dependencies. They were extracted to separate packages for easy installation and managing via Composer and NPM package managers.
+A starter has a few dependencies. They are extracted to separate packages for easy installation and managing via Composer and NPM package managers.
 
 - [tonik/gin](https://github.com/tonik/gin) (required) - Theme foundation which provides all custom functionalities
 - [tonik/cli](https://github.com/tonik/cli) (optional) - Simple CLI for initiating theme
@@ -33,9 +33,9 @@ $ git clone git@github.com:tonik/tonik.git <theme-name>
 
 ## Resolving Theme Dependencies
 
-> More detailed instructions about managing and building a theme you will find in [Development](https://github.com/tonik/tonik/wiki/Development) documentation.
+> You will find more detailed instructions about managing and building a theme in [Development](https://github.com/tonik/tonik/wiki/Development) documentation.
 
-To property bootstrap a theme you have to fetch some required dependencies and compile its assets. Before that, make sure that you are in the root folder of the theme (where `package.json` and `composer.json` files are located).
+In order to property bootstrap a theme you have to fetch some required dependencies and compile its assets. Before that, make sure that you are in the root folder of the theme (where `package.json` and `composer.json` files are located).
 
 ```bash
 # @ wp-content/themes

@@ -15,7 +15,7 @@ Project textdomain string can be configured inside `config/app.php` file and `te
 When project translations are done and properly loaded you can start making your theme multilanguage ready. You may retrieve sentences from language files using the `__` function.
 
 ```php
-__('Hello world!')
+echo __('Hello world!')
 ```
 
 Note! Instead of explicitly entering your project textdomain string you should take advantage of theme configuration. Use [`config()`]() helper function to pull textdomain directly from `config/app.php` file.
@@ -23,5 +23,5 @@ Note! Instead of explicitly entering your project textdomain string you should t
 ```php
 use function App\Theme\config;
 
-__('Hello world!', config('textdomain'))
+echo __('Hello world!', config('textdomain'))
 ```

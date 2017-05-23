@@ -12,10 +12,12 @@ Please refer to the [Codex](https://codex.wordpress.org/AJAX_in_Plugins) documen
 
 #### Provide Ajax URL for script
 
-```php
-wp_register_script('script-ajax', asset_path('js/script-ajax.js'), ['jquery'], null, true );
+Your script needs to know an URL endpoint, where they can reach your registered actions. Start with providing an Admin AJAX URL, by localizing your script with data. Use `admin_url()` function to retrieve URL for AJAX calls.
 
-wp_localize_script('script-ajax, 'Ajax', [ 
+```php
+wp_register_script('script-ajax', asset_path('js/script-ajax.js'), ['jquery'], null, true);
+
+wp_localize_script('script-ajax', 'Ajax', [ 
     'ajax' => [
         'url' => admin_url('admin-ajax.php')
     ],
@@ -25,6 +27,8 @@ wp_enqueue_script('script-ajax');
 ```
 
 #### Listen for action
+
+Register listener for your AJAX action.
 
 ```php
 namespace App\Theme\Http;
@@ -46,12 +50,14 @@ add_action('wp_ajax_nopriv_my_action', 'App\Theme\Http\action_callback');
 
 #### Calling actions from JavaScript
 
+As an example, we will use jQuery.ajax() to perform an asynchronous HTTP request to our action endpoint.
+
 ```js
 jQuery.ajax({
     url: Ajax.url,
     dataType: 'json',
     data: {
-        action: 'my_action' // Ajax action name
+        action: 'my_action' // Your AJAX action name
     }
 }).done(function(data, status, response) {
     // Callback

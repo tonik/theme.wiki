@@ -12,6 +12,19 @@ You can register components in the `config/app.php` configuration file and `auto
 
 ```php
 'autoload' => [
-    // List of components to load
+    'helpers.php',
+    'Structure/posttypes.php',
+    'Structure/taxonomies.php',
+    'Setup/actions.php',
+    'Setup/filters.php',
+    'Setup/supports.php',
+    'Setup/navs.php',
+    'Setup/sidebars.php',
+    'Setup/widgets.php',
+    'Setup/shortcodes.php',
+    'Setup/thumbnails.php',
+    'Setup/services.php',
+    'Http/assets.php',
+    'Http/ajaxes.php',
 ]
 ```

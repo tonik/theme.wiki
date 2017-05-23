@@ -16,7 +16,7 @@ Here a list of all used placeholders with descriptions:
 
 Starter comes with simple CLI and `tonik` command, which allows you to easily fill these theme details and information. Simply call `vendor/bin/tonik` command in the theme root directory. A setup wizard will guide you through the entire process.
 
-> Take a note that path to CLI file may be different if you have specified custom `vendor` folder localization in `composer.json` file.
+> Take a note that a path to CLI file may be different if you specified custom `vendor` folder localization in `composer.json` file.
 
 ```bash
 # Run setup wizard.
@@ -29,16 +29,16 @@ All of the configuration settings of a theme are stored in the `config/` directo
 
 #### `style.css`
 
-Standard theme stylesheet file. Defines all displayed details about the theme. Refer to [Codex](https://codex.wordpress.org/Theme_Development#Theme_Stylesheet) for more comprehensive information.
+Standard theme stylesheet file. Defines all details about the theme displayed in admin panel. Refer to [Codex](https://codex.wordpress.org/Theme_Development#Theme_Stylesheet) for more information.
 
 #### `config/app.php`
 
 Configuration for theme structure paths, files to autoload and other settings of core functionalities. Each option has a short description to let you know about the usage.
 
-> You may easily access these configuration values using the global `config` helper function. Read about this in [Helper functions]() documentation.
+> You can easily access these configuration values using the global `config` helper function. Read about this in [Helper functions]() documentation.
 
 #### `config/app.json`
 
-This configuration file is used by theme builder during the build process. Defines a list of front-end assets used by a theme. Also, setups build and development settings.
+This configuration file is used by theme builder during the build process. It defines a list of a front-end assets used by a theme. It also setups builder and development settings.
 
-> Complete guide about handling theme assets you will find in [Registering stylesheet and scripts]() documentation.
+> You will find complete guide about handling theme assets in [Registering stylesheet and scripts]() documentation.

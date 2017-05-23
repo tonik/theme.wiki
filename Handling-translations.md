@@ -10,11 +10,11 @@ Project textdomain string can be configured inside `config/app.php` file and `te
 
 ## Translating
 
-Inside `resources/languages` directory you will find `tonik.pot`. This is a template file for your new translation. Open it with an editor of your choice and translate available sentences.
+Inside `resources/languages` directory you will find `tonik.pot`. This is a template file for your new translation. Open it with an editor of your choice (like [Poedit](https://poedit.net/)) and translate available sentences.
 
 ## Retrieving Translation Strings
 
-When project translations are done and properly loaded you can start making your theme multilanguage ready. You may retrieve sentences from language files using the `__` function.
+When project translations are done and properly loaded you can start making your theme multilanguage ready. You may retrieve sentences from language files using the `__` gettext function.
 
 ```php
 echo __('Hello world!')

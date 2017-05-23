@@ -139,7 +139,7 @@ You can configure linting rules for project in `.stylelintrc` file. By default, 
 
 Builder rules and procedures are stored in the `build/` directory. Default settings of builder are contained in a `webpack.config.js` and `app.config.js` files. These settings are extended with theme's `config/app.json` configuration file where you can easily overwrite defaults.
 
-### Customizing asset filenames and output paths
+### Customizing assets filenames and output paths
 
 You can control outputted names with `outputs` property in `config/app.json` file. Object structure should look like this:
 
@@ -166,7 +166,7 @@ By default, starter gives you access to the jQuery shipped with WordPress.
 }
 ```
 
-Simply add to the list new entry where the key is a name under which external will be available and the name of the global variable as value.
+Simply add to the list new entry where the key is a name (under which external will be available) and the name of the global variable as value.
 
 ```json
 "externals": {

@@ -1,6 +1,6 @@
 ## Required tools
 
-Theme uses [NPM](//www.npmjs.com/) as front-end dependency manager and [Composer](//getcomposer.org/) as back-end dependency manager. Make sure your development machine have installed following dependencies:
+Theme uses [NPM](//www.npmjs.com/) as a front-end dependency manager and [Composer](//getcomposer.org/) as a back-end dependency manager. Make sure your development machine has installed following dependencies:
 
 - [Node.js](//nodejs.org/)
 - [NPM](//www.npmjs.com/)
@@ -24,11 +24,11 @@ $ composer install
 $ npm install
 ```
 
-Now have all the necessary packages to run the build process and start developing your theme.
+Now you have all the packages necessary to run the build process and start developing your theme.
 
 #### Building a Theme
 
-There are few available commands which help you to build the theme for different environments:
+There are a few available commands which help you to build the theme for different environments:
 
 ```bash
 # @ wp-content/themes/<theme-name>
@@ -111,7 +111,7 @@ Configure its settings in `config/app.json` file and start Webpack's development
 }
 ```
 
-For example, if you are using [Wocker](//wckr.github.io/), simply pass `wocker.dev` domain as the proxy field value. After you should be able to visit your WordPress installation at http://localhost:3000/ address.
+For example, if you are using [Wocker](//wckr.github.io/), simply pass `wocker.dev` domain as a proxy field value. After you should be able to visit your WordPress installation at http://localhost:3000/ address.
 
 ```json
 "settings": {
@@ -125,7 +125,7 @@ For example, if you are using [Wocker](//wckr.github.io/), simply pass `wocker.d
 
 ### Linting project stylesheets
 
-You can configure linting rules for project in `.stylelintrc` file. By default, starter setups only 4 space indentation. It doesn't enforce you to uncomfortable settings, so feel free to add here your own set of rules which lays to you the best. All available rules you can find on [Stylelint website](https://stylelint.io/user-guide/rules/).
+You can configure linting rules for project in `.stylelintrc` file. By default, starter setups only 4 space indentation. It doesn't enforce you to uncomfortable settings, so feel free to add here your own set of rules. You can find all available rules on [Stylelint website](https://stylelint.io/user-guide/rules/).
 
 ```json
 {
@@ -137,7 +137,7 @@ You can configure linting rules for project in `.stylelintrc` file. By default, 
 
 ## Customizing build process
 
-Builder rules and procedures are stored in the `build/` directory. There is a standard `webpack.config.js` and `app.config.js` which contains builder default settings. These settings are extended with theme's `config/app.json` configuration file where you can easily overwrite these defaults.
+Builder rules and procedures are stored in the `build/` directory. Default settings of builder are contained in a `webpack.config.js` and `app.config.js` files. These settings are extended with theme's `config/app.json` configuration file where you can easily overwrite defaults.
 
 ### Customizing asset filenames and output paths
 
@@ -156,7 +156,7 @@ As you see, filenames have to use [Webpack placeholders](https://webpack.js.org/
 
 ### Giving access to the global variables inside theme's scripts 
 
-To bypass conflicts with global variables, scripts outputted by Webpack are encloses inside scope. This force you explicitly say which external variables you want inside theme scripts. 
+To bypass conflicts with global variables, scripts outputted by Webpack are enclosed inside scope. This force you to say explicitly which external variables you want inside theme scripts. 
 
 By default, starter gives you access to the jQuery shipped with WordPress.
 

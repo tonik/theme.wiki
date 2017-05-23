@@ -1,6 +1,6 @@
 ## Introduction
 
-
+It is better to make your theme multilanguage ready. To help you with that starter comes preconfigured and ready for translating.
 
 ## Configuration
 
@@ -8,7 +8,7 @@ Your translation `.po` and `.mo` files should be stored in `resources/languages`
 
 Project textdomain string can be configured inside `config/app.php` file and `textdomain` option. 
 
-## Translating
+## Translating Strings
 
 Inside `resources/languages` directory you will find `tonik.pot`. This is a template file for your new translation. Open it with an editor of your choice (like [Poedit](https://poedit.net/)) and translate available sentences.
 

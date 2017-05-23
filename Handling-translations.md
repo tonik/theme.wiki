@@ -1,0 +1,27 @@
+## Introduction
+
+
+
+## Configuration
+
+
+
+Your translation `.po` and `.mo` files should be stored in `resources/languages` directory. Translations are loaded by `load_textdomain()` function inside `app/Setup/support.php` component.
+
+## Translating
+
+## Retrieving Translation Strings
+
+When project translations are done and properly loaded you can start making your theme multilanguage ready. You may retrieve sentences from language files using the `__` function.
+
+```php
+__('Hello world!')
+```
+
+Note! Instead of explicitly entering your project textdomain string you should take advantage of theme configuration. Use [`config()`]() helper function to pull textdomain directly from `config/app.php` file.
+
+```php
+use function App\Theme\config;
+
+__('Hello world!', config('textdomain'))
+```

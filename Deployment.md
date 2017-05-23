@@ -1,6 +1,6 @@
 ## Server requirements
 
-This theme follows WordPress [recommended requirements](https://wordpress.org/about/requirements/). Your server must fulfill requirements:
+This theme follows WordPress [recommended requirements](https://wordpress.org/about/requirements/). Your server must fulfill following requirements:
 
 - At least PHP >= 5.6 (PHP >= 7.0 is recommended)
 - MySQL >=5.6 or MariaDB >=10.0
@@ -32,7 +32,7 @@ $ composer install -o --no-devs
 $ npm install
 ```
 
-All files inside `public/` directory are ignored, it's recommended to not store compiled assets inside the repository, because of that we have to recompile theme after each deploy.
+All files inside `public/` directory are ignored. It's recommended to not store compiled assets inside the repository, because of necessity to recompile theme after each deploy.
 
 ```bash
 # @ /wp-content/themes/<theme-name>

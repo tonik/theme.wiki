@@ -48,7 +48,7 @@ themes                              # — Root of your theme
 
 ### `app/`
 
-General folder for components of your theme. All of the autoloaded files of your theme will be stored in this directory. Folder structure inside is not rigid, feel free to adjust it to your liking.
+General folder for components of your theme. All of the autoloaded files of your theme will be stored in this directory. Folder structure inside is not strict, feel free to adjust it to your preferences.
 
 ### `bootstrap/`
 

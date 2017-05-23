@@ -4,9 +4,9 @@
 
 ## Configuration
 
-
-
 Your translation `.po` and `.mo` files should be stored in `resources/languages` directory. Translations are loaded by `load_textdomain()` function inside `app/Setup/support.php` component.
+
+Project textdomain string can be configured inside `config/app.php` file and `textdomain` option. 
 
 ## Translating
 

@@ -1,0 +1,59 @@
+## Introduction
+
+WordPress gives you the ability to define various AJAX actions, which you can afterward hit with HTTP requests in order to create dynamic JavaScript components for your theme.
+
+## Configuration
+
+Your ajax listeners should be registered inside `app/Http/ajaxes.php` file.
+
+## Usage
+
+Please refer to the [Codex](https://codex.wordpress.org/AJAX_in_Plugins) documentation for comprehensive guides about creating AJAX actions.
+
+#### Provide Ajax URL for script
+
+```php
+wp_register_script('script-ajax', asset_path('js/script-ajax.js'), ['jquery'], null, true );
+
+wp_localize_script('script-ajax, 'Ajax', [ 
+    'ajax' => [
+        'url' => admin_url('admin-ajax.php')
+    ],
+]);
+
+wp_enqueue_script('script-ajax');
+```
+
+#### Listen for action
+
+```php
+namespace App\Theme\Http;
+
+/**
+ * My AJAX action callback.
+ *
+ * @return void
+ */
+function action_callback()
+{
+    // Action logic...
+
+    die();
+}
+add_action('wp_ajax_my_action', 'App\Theme\Http\action_callback');
+add_action('wp_ajax_nopriv_my_action', 'App\Theme\Http\action_callback');
+```
+
+#### Calling actions from JavaScript
+
+```js
+jQuery.ajax({
+    url: Ajax.url,
+    dataType: 'json',
+    data: {
+        action: 'my_action' // Ajax action name
+    }
+}).done(function(data, status, response) {
+    // Callback
+});
+```

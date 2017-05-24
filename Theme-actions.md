@@ -5,11 +5,11 @@ As a simple example, let's output `Hello World` to the footer.
 ```php
 namespace App\Theme\Setup;
 
-function render_hello_text()
+function render_text()
 {
     echo "Hello world!";
 }
-add_action('wp_footer', 'App\Theme\Setup\render_hello_text');
+add_action('wp_footer', 'App\Theme\Setup\render_text');
 ```
 
 ## Examples

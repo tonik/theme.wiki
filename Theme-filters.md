@@ -16,7 +16,7 @@ add_filter('excerpt_length', 'App\Theme\Setup\modify_excerpt_length');
 
 Controlling sidebar visibility is a great use case for custom filters. Let's start with defining our sidebar inside filtered conditional.
 
-```php
+```html
 <?php if (apply_filters('theme/sidebar/visibility', true)): ?>
     <aside>
         <?php get_sidebar() ?>

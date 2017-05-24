@@ -10,7 +10,7 @@ add_filter('excerpt_length', 'App\Theme\Setup\modify_excerpt_length');
 
 ## Example
 
-#### Using filters to display sidebar on specific views
+#### Using filters to control sidebar visibility on specific views
 
 ```php
 function display_sidebar($status)

@@ -1,10 +1,10 @@
 ## Introduction
 
-Separation of visual layer and application logic was always a problem when developing WordPress themes. The starter offers you some additional tools to solve this problem. Ability to share and pass data between divided templates give you a lot of flexibility.
+Separation of visual layer and application logic was always a problem while developing WordPress themes. The starter offers you some additional tools to solve this problem. Ability to share and pass data between divided templates give you a lot of flexibility.
 
 ## Configuration
 
-By default template files are stored inside `resources/templates` directory. You can control it inside `config/app.php` file and `directories.templates` property.
+By default template files are stored inside `resources/templates` directory. You can control it inside `config/app.php` file (a `directories.templates` property).
 
 ```php
 'directories' => [
@@ -12,7 +12,7 @@ By default template files are stored inside `resources/templates` directory. You
 ]
 ```
 
-You may also customize files extension. By default, it is `.tpl.php`, however fell free to change it as you like in configuration file and `templates.extension` option.
+You may also customize files extension. By default, it is `.tpl.php`, however feel free to change it as you like in configuration file (a `templates.extension` option).
 
 ```php
 'templates' => [
@@ -46,7 +46,7 @@ You can expect this output:
 
 ## Examples
 
-Managing templates rendering with hooks it's a great way for creating reusable and easy to maintain a visual layer of your theme.
+Managing templates rendering with hooks is a great way for creating reusable and easy to maintain visual layer of your theme.
 
 ### Rendering theme's single post view with help of hooks
 
@@ -74,7 +74,7 @@ use function App\Theme\template;
 template('single');
 ```
 
-We can proceed and create a view file for post content.
+We can proceed and create a view file for a post content.
 
 ```html
 <!-- @ resources/templates/partials/content.tpl.php -->

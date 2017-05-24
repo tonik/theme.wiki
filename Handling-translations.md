@@ -4,7 +4,7 @@ It is better to make your theme multilanguage ready. To help you with that start
 
 Your translation `.po` and `.mo` files should be stored in `resources/languages` directory. Translations are loaded by `load_textdomain()` function inside `app/Setup/support.php` component.
 
-Project textdomain string can be configured inside `config/app.php` file and `textdomain` option. 
+Project textdomain string can be configured inside `config/app.php` file with `textdomain` option. 
 
 ## Translating Strings
 
@@ -12,7 +12,7 @@ Inside `resources/languages` directory you will find `tonik.pot`. This is a temp
 
 ## Retrieving Translation Strings
 
-When project translations are done and properly loaded you can start making your theme multilanguage ready. You may retrieve sentences from language files using the `__` gettext function.
+When project translations are done and properly loaded you can start making your theme multilanguage ready. You can retrieve sentences from language files using the `__` gettext function.
 
 ```php
 echo __('Hello world!')

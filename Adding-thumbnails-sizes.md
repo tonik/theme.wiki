@@ -15,5 +15,5 @@ add_image_size('custom-thumbnail', 800, 600, true);
 Reference name of newly created image size when outputting images.
 
 ```php
-the_post_thumbnail('custom-thumbnail');
+<?php the_post_thumbnail('custom-thumbnail'); ?>
 ```

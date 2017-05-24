@@ -8,7 +8,7 @@ Your ajax listeners should be registered inside `app/Http/ajaxes.php` file.
 
 ## Usage
 
-Please refer to the [Codex](https://codex.wordpress.org/AJAX_in_Plugins) documentation for comprehensive guides about creating AJAX actions.
+> Please refer to the [Codex](https://codex.wordpress.org/AJAX_in_Plugins) documentation for comprehensive guides about creating AJAX actions.
 
 #### Provide Ajax URL for script
 

@@ -1,6 +1,6 @@
-WordPress gives you the ability to define various AJAX actions, which you can afterward hit with HTTP requests in order to create dynamic JavaScript components for your theme. Your ajax listeners should be registered inside `app/Http/ajaxes.php` file.
+WordPress gives you the ability to define various AJAX actions, which you can afterward hit with HTTP requests in order to create dynamic JavaScript components for your theme. 
 
-> Please refer to the [Codex](https://codex.wordpress.org/AJAX_in_Plugins) documentation for comprehensive guides about creating AJAX actions.
+Your ajax listeners should be registered inside `app/Http/ajaxes.php` file.
 
 ```php
 namespace App\Theme\Http;
@@ -12,6 +12,8 @@ function handle_ajax_action()
 add_action('wp_ajax_my_action', 'App\Theme\Http\handle_ajax_action');
 add_action('wp_ajax_nopriv_my_action', 'App\Theme\Http\handle_ajax_action');
 ```
+
+> Please refer to the [Codex](https://codex.wordpress.org/AJAX_in_Plugins) documentation for comprehensive guides about creating AJAX actions.
 
 ## Example
 

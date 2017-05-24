@@ -42,7 +42,7 @@ add_action('wp_ajax_nopriv_my_action', 'App\Theme\Http\handle_ajax_action');
 As an example, we will use jQuery.ajax() to perform an asynchronous HTTP request to our action endpoint.
 
 ```js
-jQuery.ajax({
+$.ajax({
     url: Ajax.url,
     dataType: 'json',
     data: {

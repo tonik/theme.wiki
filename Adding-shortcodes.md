@@ -4,12 +4,17 @@ Shortcodes allow you to easily embed a dynamic content into the body of a page o
 
 ## Usage
 
-```
+```php
 function render_shortcode($atts, $content)
 {
-    // logic
+    // $atts: ['attr' => 'attribute']
+    // $content: 'Content'
 }
-add_shortcode('button', 'App\Theme\Setup\render_shortcode');
+add_shortcode('shortcode', 'App\Theme\Setup\render_shortcode');
+```
+
+```
+[shortcode attr="attribute"]Content[/shortcode]
 ```
 
 ## Examples

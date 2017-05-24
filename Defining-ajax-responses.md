@@ -27,14 +27,14 @@ Register listener for your AJAX action.
 ```php
 namespace App\Theme\Http;
 
-function action_callback()
+function handle_ajax_action()
 {
     // Action logic...
 
     die();
 }
-add_action('wp_ajax_my_action', 'App\Theme\Http\action_callback');
-add_action('wp_ajax_nopriv_my_action', 'App\Theme\Http\action_callback');
+add_action('wp_ajax_my_action', 'App\Theme\Http\handle_ajax_action');
+add_action('wp_ajax_nopriv_my_action', 'App\Theme\Http\handle_ajax_action');
 ```
 
 ### 3. Calling actions from JavaScript

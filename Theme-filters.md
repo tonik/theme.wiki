@@ -24,7 +24,7 @@ Controlling sidebar visibility is a great use case for custom filters. Let's sta
 <?php endif ?>
 ```
 
-Create a filter which hides the sidebar on a page and 404 error view.
+Create a filter which hides the sidebar on a page with 404 error view.
 
 ```php
 function display_sidebar($status)

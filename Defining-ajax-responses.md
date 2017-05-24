@@ -39,7 +39,7 @@ add_action('wp_ajax_nopriv_my_action', 'App\Theme\Http\handle_ajax_action');
 
 ### 3. Calling actions from JavaScript
 
-As an example, we will use jQuery.ajax() to perform an asynchronous HTTP request to our action endpoint.
+As an example, we will use $.ajax() to perform an asynchronous HTTP request to our action endpoint.
 
 ```js
 $.ajax({

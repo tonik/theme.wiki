@@ -105,16 +105,16 @@ function bind_api_authorize_service()
      *
      * @return array
      */
-    theme()->bind('api/auth', function () {
-        if (false === ($response = get_transient('api/auth/response/transient'))) {
-            $response = wp_remote_post("https://api.io/auth", [
+    theme()->bind('api/endpoint', function () {
+        if (false === ($response = get_transient('api/endpoint/response/transient'))) {
+            $response = wp_remote_post("https://api.io/endpoint", [
                 'body' => [
                     'client_id'  => CLIENT_ID,
                     'secret_key' => SECRET_KEY
                 ]
             ]);
 
-            set_transient('api/auth/response/transient', $response, DAY_IN_SECONDS);
+            set_transient('api/endpoint/response/transient', $response, DAY_IN_SECONDS);
         }
 
         return json_decode($response['body']);

@@ -12,7 +12,7 @@ Your ajax listeners should be registered inside `app/Http/ajaxes.php` file.
 
 #### Provide Ajax URL for script
 
-Your script needs to know an URL endpoint, where they can reach your registered actions. Start with providing an Admin AJAX URL, by localizing your script with data. Use `admin_url()` function to retrieve URL for AJAX calls.
+Your scripts need to know an URL endpoint, where they can reach your registered actions. Start with providing an Admin AJAX URL, by localizing your script with data. Use `admin_url()` function to pull URL for AJAX calls.
 
 ```php
 wp_register_script('script-ajax', asset_path('js/script-ajax.js'), ['jquery'], null, true);

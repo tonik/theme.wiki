@@ -1,6 +1,6 @@
 Filters can change an output or behavior of different parts of your theme or WordPress. They should be defined inside `app/Setup/filters.php` file.
 
-Inside you can see a standard example of modifying the length of except.
+Inside you can see a standard example of modifying the length of excerpt.
 
 ```php
 function modify_excerpt_length()

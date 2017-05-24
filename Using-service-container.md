@@ -16,7 +16,7 @@ It's recommended to use a [`theme()`]() helper function for operating on service
 
 #### Creating services
 
-You should register your project bindings within a named function which is attached to the `init` action hook. This will give you confidence that everything is booted and ready for binding.
+You should register your project bindings within a named function which is attached to the `init` action hook. This will give you a confidence that everything is booted and ready for binding.
 
 Register your service with `theme()` helper inside the hooked function. Remember to import a proper use statement (`use function App\Theme\theme`).
 
@@ -34,7 +34,7 @@ function bind_service()
 add_action('init', 'App\Theme\Setup\bind_service');
 ```
 
-#### Reteriving services
+#### Retrieving services
 
 After service registration, you can also retrieve it with `theme()` helper function. Pass its name as the first parameter or use `get` method.
 

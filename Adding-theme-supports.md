@@ -7,9 +7,5 @@ Theme supports have to be registered inside `app/Setup/supports.php` file on `af
 Simply call `add_theme_support()` function with choosen option inside hooked function.
 
 ```php
-function add_theme_supports()
-{
-    add_theme_support('post-thumbnails');
-}
-add_action('after_setup_theme', 'App\Theme\Setup\add_theme_supports');
+add_theme_support('post-thumbnails');
 ```

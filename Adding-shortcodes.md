@@ -1,8 +1,16 @@
 ## Configuration
 
-Shortcodes allow you to easily embed a dynamic content into the body of a page or post in the form of a simple string. 
+Shortcodes allow you to easily embed a dynamic content into the body of a page or post in the form of a simple string. You should register your custom shortcodes in `app/Setup/shortcodes.php` with `add_shortcode` function.
 
 ## Usage
+
+Determine the structure of your custom shortcode.
+
+```
+[shortcode attr="attribute"]Content[/shortcode]
+```
+
+Next, register shortcode handler function.
 
 ```php
 function render_shortcode($atts, $content)
@@ -11,10 +19,6 @@ function render_shortcode($atts, $content)
     // $content: 'Content'
 }
 add_shortcode('shortcode', 'App\Theme\Setup\render_shortcode');
-```
-
-```
-[shortcode attr="attribute"]Content[/shortcode]
 ```
 
 ## Examples

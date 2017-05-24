@@ -14,7 +14,7 @@ register_sidebar([
 
 ## Usage
 
-To render sidebar content just call render on a previously registered sidebar.
+To render sidebar content just run `dynamic_sidebar` function with a previously registered sidebar name.
 
 ```php
 <?php dynamic_sidebar('sidebar') ?>

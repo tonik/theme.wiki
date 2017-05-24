@@ -1,3 +1,7 @@
+## Introduction
+
+Registering menus allow for creating easily customizable menus areas, which can be managed inside `Appearance > Menus` administration panel.
+
 ## Configuration
 
 You should register navigations in `app/Setup/navs.php` file with `register_nav_menus` function.

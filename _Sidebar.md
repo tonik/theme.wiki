@@ -23,7 +23,6 @@
 - [Adding theme supports](//github.com/tonik/tonik/wiki/Adding-theme-supports)
 - [Adding thumbnails sizes](//github.com/tonik/tonik/wiki/Adding-thumbnails-sizes)
 - [Registering sidebars](//github.com/tonik/tonik/wiki/Registering-sidebars)
-- [Creating widgets](//github.com/tonik/tonik/wiki/Creating-widgets)
 - [Adding shortcodes](//github.com/tonik/tonik/wiki/Adding-shortcodes)
 
 ### Structure

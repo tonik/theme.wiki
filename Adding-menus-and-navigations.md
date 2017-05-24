@@ -1,6 +1,6 @@
 ## Introduction
 
-Registering menus allow for creating easily customizable menus areas, which can be managed inside `Appearance > Menus` administration panel.
+Navigations allow for creating easily customizable menus areas, which can be managed inside `Appearance > Menus` administration panel.
 
 ## Configuration
 

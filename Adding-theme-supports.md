@@ -6,7 +6,7 @@ Theme supports have to be registered inside `app/Setup/supports.php` file on `af
 
 > Take a look at [Codex](https://developer.wordpress.org/reference/functions/add_theme_support/#more-information) for all available support options.
 
-Simply call `add_theme_support()` function with desired option inside hooked function.
+Simply call `add_theme_support()` function with choosen option inside hooked function.
 
 ```php
 function add_theme_supports()

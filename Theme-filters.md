@@ -1,4 +1,4 @@
-Filter changes an output/behavior of different parts of your theme or WordPress. They should be defined inside `app/Setup/filters.php` file.
+Filter can change an output/behavior of different parts of your theme or WordPress. They should be defined inside `app/Setup/filters.php` file.
 
 ```php
 function modify_excerpt_length()

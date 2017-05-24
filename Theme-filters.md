@@ -10,9 +10,9 @@ function modify_excerpt_length()
 add_filter('excerpt_length', 'App\Theme\Setup\modify_excerpt_length');
 ```
 
-## Example
+## Examples
 
-#### Using filters to control sidebar visibility on specific views
+### Using filters to control sidebar visibility on specific views
 
 Controlling sidebar visibility is a great use case for custom filters. Let's start with defining our sidebar inside filtered conditional.
 

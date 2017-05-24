@@ -1,5 +1,3 @@
-## Configuration
-
 Shortcodes allow you to easily embed a dynamic content into the body of a page or post in the form of a simple string. You should register your custom shortcodes in `app/Setup/shortcodes.php` with `add_shortcode` function.
 
 ## Usage

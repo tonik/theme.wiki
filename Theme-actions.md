@@ -17,7 +17,9 @@ add_action('wp_footer', 'App\Theme\Setup\render_hello_text');
 ```html
 <?php if (have_posts()) : ?>
     <?php while (have_posts()) : the_post() ?>
-        <?php do_action('theme/single/content') ?>
+        <article>
+            <?php do_action('theme/single/content') ?>
+        </article>
     <?php endwhile ?>
 <?php endif ?>
 ```

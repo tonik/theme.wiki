@@ -17,5 +17,5 @@ register_sidebar([
 To render sidebar content just run `dynamic_sidebar` function with a previously registered sidebar name.
 
 ```php
-<?php dynamic_sidebar('sidebar') ?>
+dynamic_sidebar('sidebar');
 ```

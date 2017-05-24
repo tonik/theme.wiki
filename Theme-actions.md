@@ -15,13 +15,13 @@ add_action('wp_footer', 'App\Theme\Setup\render_hello_text');
 ### Rendering template partials with actions
 
 ```html
-<?php if (have_posts()) : ?>
-    <?php while (have_posts()) : the_post() ?>
-        <article>
+<article>
+    <?php if (have_posts()) : ?>
+        <?php while (have_posts()) : the_post() ?>
             <?php do_action('theme/single/content') ?>
-        </article>
-    <?php endwhile ?>
-<?php endif ?>
+        <?php endwhile ?>
+    <?php endif ?>
+</article>
 ```
 
 ```php

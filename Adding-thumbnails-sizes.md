@@ -1,5 +1,3 @@
-## Configuration
-
 Registering own thumbnails allows for creating additional images sizes, beyond those shipped with WordPress. Your new image sizes should be registered inside `app/Setup/thumbnails.php` file with `add_image_size` function within `after_setup_theme` action hook.
 
 ```php

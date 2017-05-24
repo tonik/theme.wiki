@@ -32,7 +32,7 @@ $ composer install -o --no-devs
 $ npm install
 ```
 
-All files inside `public/` directory are ignored. It's recommended to not store compiled assets inside the repository, because of necessity to recompile theme after each deploy.
+All files inside `public/` directory are ignored, it's recommended to not store compiled assets inside the repository. This requires us to build theme after each deploy.
 
 ```bash
 # @ /wp-content/themes/<theme-name>

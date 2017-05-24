@@ -2,22 +2,9 @@ WordPress gives you the ability to define various AJAX actions, which you can af
 
 Your ajax listeners should be registered inside `app/Http/ajaxes.php` file.
 
-```php
-namespace App\Theme\Http;
-
-function handle_ajax_action()
-{
-    // logic
-}
-add_action('wp_ajax_my_action', 'App\Theme\Http\handle_ajax_action');
-add_action('wp_ajax_nopriv_my_action', 'App\Theme\Http\handle_ajax_action');
-```
-
 > Please refer to the [Codex](https://codex.wordpress.org/AJAX_in_Plugins) documentation for comprehensive guides about creating AJAX actions.
 
-## Example
-
-#### 1. Provide Ajax URL for script
+### 1. Provide Ajax URL for script
 
 Your scripts need to know an URL endpoint, where they can reach your registered actions. Start with providing an Admin AJAX URL, by localizing your script with data. Use `admin_url()` function to pull URL for AJAX calls.
 
@@ -33,7 +20,7 @@ wp_localize_script('script-ajax', 'Ajax', [
 wp_enqueue_script('script-ajax');
 ```
 
-#### 2. Listen for action
+### 2. Listen for action
 
 Register listener for your AJAX action.
 
@@ -50,7 +37,7 @@ add_action('wp_ajax_my_action', 'App\Theme\Http\action_callback');
 add_action('wp_ajax_nopriv_my_action', 'App\Theme\Http\action_callback');
 ```
 
-#### 3. Calling actions from JavaScript
+### 3. Calling actions from JavaScript
 
 As an example, we will use jQuery.ajax() to perform an asynchronous HTTP request to our action endpoint.
 

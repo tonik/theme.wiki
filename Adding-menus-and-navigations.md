@@ -6,8 +6,6 @@ Registering menus allow for creating easily customizable menus areas, which can 
 
 You should register navigations in `app/Setup/navs.php` file with `register_nav_menus` function.
 
-## Usage
-
 By default, starter registers the "Primary" navigation. 
 
 ```php
@@ -22,5 +20,15 @@ Add new entries to the array in order to register additional navigations. Assist
 register_nav_menus([
     'primary' => __('Primary', config('textdomain')),
     'secondary' => __('Secondary', config('textdomain')),
+]);
+```
+
+## Usage
+
+Use `wp_nav_menu` to output menu assigned to previously registered navigation area.
+
+```php
+wp_nav_menu([
+    'theme_location' => 'secondary'
 ]);
 ```

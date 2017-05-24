@@ -1,6 +1,6 @@
-Starter provides a variety of global "helper" functions. They facilitate the use of starter foundation modules and functionalities. You can reach for them at any moment inside your theme components.
+Starter provides a variety of global "helper" functions. They facilitate the use of starter foundation modules and functionalities. You can reach them at any moment inside your theme components.
 
-All helper functions should be stored in `app/helpers.php` file. Feel free to define your own functions in there.
+All helper functions should be stored in `app/helpers.php` file. Feel free to define your own functions there.
 
 ---
 
@@ -8,7 +8,7 @@ All helper functions should be stored in `app/helpers.php` file. Feel free to de
 
 Helper function for accessing global Theme Service Container. Read more about usage in [Service Container]() documentation.
 
-Calling without any parameter will give you whole theme container object.
+Calling without any parameter returns whole theme container object.
 
 ```php
 use function App\Theme\theme;
@@ -40,7 +40,7 @@ theme('config', ['key' => 'value']);
 
 Alias function for resolving theme configuration defined in `config/app.php` file.
 
-The argumentless call will give you an instance of `Tonik\Gin\Foundation\Config` class which implement the `ArrayAccess` interface so you can iterate on it as on standard array. Learn more in [Config documentation]().
+The 'argumentless' call will give you an instance of `Tonik\Gin\Foundation\Config` class which implement the `ArrayAccess` interface, so you can iterate on it like on a standard array. Learn more in [Config documentation]().
 
 ```php
 use function App\Theme\config;
@@ -64,8 +64,8 @@ $textdomain = config('textdomain');
 
 #### `template()`
 
-Makes easy to render different templates part stored in separated files. Call with template path to in
-Give an array of values as the second argument in order to pass dedicated variables for this view. More detailed usage description in [Template documentation]().
+Makes easy to render different templates part stored in separated files. Call with template path and
+array of values as the second argument in order to pass dedicated variables for this view. More detailed usage description here: [Template documentation]().
 
 ```html
 <!-- @ resources/templates/partials/button.tpl.php -->
@@ -79,7 +79,7 @@ template('partials/button', ['title' => 'Click me']);
 // Outputs: <button>Click me</button>
 ```
 
-You may also pass an array as the first argument. This allows for rendering altered variants of a specific template.
+You can also pass an array as the first argument. This allows you to render altered variants of a specific template.
 
 ```html
 <!-- @ resources/templates/partials/button-input.tpl.php -->
@@ -97,7 +97,7 @@ template(['partials/button', 'input'], ['title' => 'Click me']);
 
 #### `asset()`
 
-Return an instance of `Tonik\Gin\Asset\Asset` class and gives you the ability to pull information like directory or URL of passed asset. More comprehensive description in [Asset documentation]().
+Returns an instance of `Tonik\Gin\Asset\Asset` class and gives you the ability to pull information like directory or URL of passed asset. More detailed description in [Asset documentation]().
 
 ```php
 use function App\Theme\asset;
@@ -121,7 +121,7 @@ $path = asset_path('css/app.css');
 // $path: '<website-address>/wp-content/themes/<theme-name>/public/css/app.css'
 ```
 
-It's especially helpful when registering application stylesheets and scripts or referencing images.
+It's especially helpful while registering application stylesheets and scripts or referencing images.
 
 ```php
 wp_enqueue_style('app', asset_path('css/app.css'));

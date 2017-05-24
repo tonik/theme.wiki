@@ -1,4 +1,4 @@
-WordPress gives you the ability to define various AJAX actions, which you can afterward hit with HTTP requests in order to create dynamic JavaScript components for your theme. 
+WordPress gives you a ability to define various AJAX actions, which you can afterward hit with HTTP requests in order to create dynamic JavaScript components for your theme. 
 
 Your ajax listeners should be registered inside `app/Http/ajaxes.php` file.
 

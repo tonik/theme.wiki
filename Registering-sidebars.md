@@ -13,3 +13,9 @@ register_sidebar([
 ```
 
 ## Usage
+
+To render sidebar content just call render on a previously registered sidebar.
+
+```php
+<?php dynamic_sidebar('sidebar') ?>
+```

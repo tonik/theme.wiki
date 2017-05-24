@@ -25,6 +25,8 @@ add_shortcode('shortcode', 'App\Theme\Setup\render_shortcode');
 
 ### Rendering button with `template()` helper function
 
+You may use `template()` function to render markup of elements. It is a great way to maintain separation of presentation logic from business logic.
+
 ```php
 function render_button_shortcode($atts, $content)
 {

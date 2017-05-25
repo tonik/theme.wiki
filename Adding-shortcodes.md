@@ -28,6 +28,8 @@ You may use `template()` function to render markup of elements. It is a great wa
 Your handler function needs to return a string instead of outputting. We can achieve this by starting output buffer before using `template` function and returning content of the buffer from the handler. 
 
 ```php
+namespace App\Theme\Setup;
+
 function render_button_shortcode($atts, $content)
 {
     $attributes = shortcode_atts([

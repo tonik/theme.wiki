@@ -1,3 +1,5 @@
+[Advanced Custom Fields](https://www.advancedcustomfields.com) plugin allows you to create user-friendly administration pages and custom fields.
+
 ## Configuration
 
 Advanced Custom Fields initiation files may be easily blended into a current folder structure. It's recommended to create additional `ACF/` directory inside `Structure/` folder. You can hold there all components related to ACF (like creating fields schema and custom admin pages).

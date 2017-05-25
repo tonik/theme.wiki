@@ -16,40 +16,49 @@ add_action('wp_footer', 'App\Theme\Setup\render_text');
 
 ### Rendering template partials with actions
 
-Start with making `single.tpl.php` post template with standard WordPress loop, but instead of the actual post body, let's create custom `theme/single/content` action. You will later hook to that action to render actual post content.
+Start with making `single.tpl.php` post template with side content, but instead of the sidebar body, execute custom `theme/single/sidebar` action. You will later hook to that action to render actual sidebar.
 
 ```html
 <!-- @ resources/templates/single.tpl.php -->
 
-<?php if (have_posts()) : ?>
-    <?php while (have_posts()) : the_post() ?>
-        <?php do_action('theme/single/content') ?>
-    <?php endwhile ?>
-<?php endif ?>
+<aside>
+    <?php do_action('theme/single/sidebar') ?>
+</aside>
 ```
 
-Next, create the `content.tpl.php` template with a content of the post.
+Next, create the `sidebar.tpl.php` where you output specified sidebar with `dynamic_sidebar` function.
 
 ```html
-<!-- @ resources/templates/partials/single/content.tpl.php -->
+<!-- @ resources/templates/partials/sidebar.tpl.php -->
 
-<article>
-    <header>
-        <h1><?php the_title() ?></h1>
-    </header>
-
-    <p><?php the_content() ?></p>
-</article>
+<?php if (is_active_sidebar('sidebar')) : ?>
+    <?php dynamic_sidebar('sidebar') ?>
+<?php else: ?>
+    <h5>Sidebar</h5>
+    <p>Your sidebar is empty.</p>
+<?php endif; ?>
 ```
 
-Now, hook to previously created action inside `single.tpl.php` and render `content.tpl.php` file with `template()` function. Notice the use of `get_post_format()` to output a diffrent template variant based on the post format.
+We also need main controller file for sidebar itself. It should just render `sidebar.tpl.php` template.
+
+```php
+// @ sidebar.php
+
+namespace App\Theme;
+
+use function App\Theme\template;
+
+template('partials/sidebar');
+```
+
+Finally, hook to previously created action inside `single.tpl.php` and output sidebar (the `sidebar.php` file) with `get_sidebar()` function.
 
 ```php
 // @ app/Setup/actions.php
 
-function render_post_content()
+function render_sidebar()
 {
-    template(['partials/post/content', get_post_format()]);
+    get_sidebar();
 }
-add_action('theme/single/content', 'App\Theme\Setup\render_post_content');
+add_action('theme/single/sidebar', 'App\Theme\Setup\render_sidebar');
 ```

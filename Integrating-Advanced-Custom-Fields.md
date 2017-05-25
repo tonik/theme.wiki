@@ -7,9 +7,9 @@ theme
 ```
 
 ```php
-namespace Ticktocking\Theme\Structure\ACF;
+namespace App\Theme\Structure\ACF;
 
-use function Ticktocking\Theme\config;
+use function App\Theme\config;
 
 if(function_exists('acf_add_options_page')) {
     acf_add_options_page([

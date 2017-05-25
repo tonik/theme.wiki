@@ -10,25 +10,7 @@ theme
     │   │   │   ├── settings.php    # — Theme settings page configuration file
 ```
 
-For example, let's make administration page for theme's general settings.
-
-```php
-namespace App\Theme\Structure\ACF;
-
-use function App\Theme\config;
-
-if(function_exists('acf_add_options_page')) {
-    acf_add_options_page([
-        'page_title' => __('Theme Settings', config('textdomain')),
-        'menu_title' => __('Theme Settings', config('textdomain')),
-        'menu_slug' => 'theme-settings',
-        'capability' => 'edit_posts',
-        'redirect' => false
-    ]);
-}
-```
-
-.. and add the new component to autoload list inside the configuration file.
+Remember to add a file path of the new component to autoload list inside a configuration file.
 
 ```php
 'autoload' => [
@@ -36,4 +18,24 @@ if(function_exists('acf_add_options_page')) {
     'Structure/ACF/settings.php',
     //...
 ],
+```
+
+## Examples
+
+### Administration page for theme's general settings
+
+Let's create the settings page for our theme.
+
+```php
+namespace App\Theme\Structure\ACF;
+
+use function App\Theme\config;
+
+acf_add_options_page([
+    'page_title' => __('Theme Settings', config('textdomain')),
+    'menu_title' => __('Theme Settings', config('textdomain')),
+    'menu_slug' => 'theme-settings',
+    'capability' => 'edit_posts',
+    'redirect' => false
+]);
 ```

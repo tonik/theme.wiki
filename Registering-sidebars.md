@@ -3,7 +3,7 @@ The sidebars are areas (managed in `Appearance > Widgets`) where you can allocat
 Inside `sidebars.php` you will see an example sidebar. Customize it to your needs or add another one.
 
 ```php
-namespace App\Theme\Setup;
+namespace App\Theme\Structure;
 
 use function App\Theme\config;
 
@@ -15,7 +15,7 @@ function register_widget_areas()
         'description' => __('Website sidebar', config('textdomain')),
     ]);
 }
-add_action('widgets_init', 'App\Theme\Setup\register_widget_areas');
+add_action('widgets_init', 'App\Theme\Structure\register_widget_areas');
 ```
 
 ## Usage

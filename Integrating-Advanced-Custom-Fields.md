@@ -1,5 +1,5 @@
 ```
-themes
+theme
     ├── app/
     │   ├── Structure/
     │   │   ├── ACF/                # — Directory for ACF components

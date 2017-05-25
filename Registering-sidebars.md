@@ -3,11 +3,19 @@ The sidebars are areas (managed in `Appearance > Widgets`) where you can allocat
 Inside `sidebars.php` you will see an example sidebar. Customize it to your needs or add another one.
 
 ```php
-register_sidebar([
-    'id' => 'sidebar',
-    'name' => __('Sidebar', config('textdomain')),
-    'description' => __('Website sidebar', config('textdomain')),
-]);
+namespace App\Theme\Setup;
+
+use function App\Theme\config;
+
+function register_widget_areas()
+{
+    register_sidebar([
+        'id' => 'sidebar',
+        'name' => __('Sidebar', config('textdomain')),
+        'description' => __('Website sidebar', config('textdomain')),
+    ]);
+}
+add_action('widgets_init', 'App\Theme\Setup\register_widget_areas');
 ```
 
 ## Usage

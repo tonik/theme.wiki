@@ -35,8 +35,8 @@ In order to autoload your own new component, add a new entry to the `autoload` l
 
 ```php
 'autoload' => [
-    // (...)
+    //...
     'Structure/settings.php', // <-- your new component
-    // (...)
+    //...
 ]
 ```

@@ -1,3 +1,5 @@
+Advanced Custom Fields initiation files may be easily blended into a current folder structure. It's recommended to create additional `ACF/` directory inside `Structure/` folder. You can hold there all components related to ACF (like creating fields schema and custom admin pages).
+
 ```
 theme
     ├── app/
@@ -5,6 +7,8 @@ theme
     │   │   ├── ACF/                # — Directory for ACF components
     │   │   │   ├── settings.php    # — Theme settings page configuration file
 ```
+
+For example, let's make administration page for theme's general settings.
 
 ```php
 namespace App\Theme\Structure\ACF;
@@ -21,6 +25,8 @@ if(function_exists('acf_add_options_page')) {
     ]);
 }
 ```
+
+Finally, add the component file to autoload list inside the configuration file.
 
 ```php
 'autoload' => [

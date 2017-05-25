@@ -4,6 +4,7 @@ Starter registers `book_genre` taxonomy as an example. Customize it to your need
 
 ```php
 namespace App\Theme\Structure;
+
 function register_book_genre_taxonomy()
 {
     register_taxonomy('book_genre', 'book', [

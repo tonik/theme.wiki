@@ -9,6 +9,8 @@ Start with determining the structure of your custom shortcode.
 Next, register shortcode handler function.
 
 ```php
+namespace App\Theme\Setup;
+
 function render_shortcode($atts, $content)
 {
     // $atts: ['attr' => 'attribute']

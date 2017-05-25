@@ -26,7 +26,7 @@ if(function_exists('acf_add_options_page')) {
 }
 ```
 
-Finally, add the component file to autoload list inside the configuration file.
+.. and add the new component to autoload list inside the configuration file.
 
 ```php
 'autoload' => [

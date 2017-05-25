@@ -6,7 +6,7 @@ Registered files are autoloaded on theme bootstrap in `functions.php` file.
 
 ## Configuration
 
-You can register components in the `config/app.php` configuration file (`autoload` option). It holds a list of file paths which will be autoloaded. Remember, order on the list matters. Paths should be entered as relative to the `app/` directory. 
+You can register components in the `config/app.php` configuration file with `autoload` option. It holds a list of file paths which will be autoloaded. Remember, order on the list matters. Paths should be entered as relative to the `app/` directory. 
 
 > Note! Make sure that `helpers.php` file is registered first. All other components usually make use of helper functions inside.
 

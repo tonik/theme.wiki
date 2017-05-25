@@ -11,16 +11,16 @@ You can register components in the `config/app.php` configuration file with `aut
 ```php
 'autoload' => [
     'helpers.php',
+    'Structure/navs.php',
+    'Structure/widgets.php',
+    'Structure/sidebars.php',
     'Structure/posttypes.php',
     'Structure/taxonomies.php',
+    'Structure/shortcodes.php',
+    'Structure/thumbnails.php',
     'Setup/actions.php',
     'Setup/filters.php',
     'Setup/supports.php',
-    'Setup/navs.php',
-    'Setup/sidebars.php',
-    'Setup/widgets.php',
-    'Setup/shortcodes.php',
-    'Setup/thumbnails.php',
     'Setup/services.php',
     'Http/assets.php',
     'Http/ajaxes.php',
@@ -35,20 +35,8 @@ In order to autoload your own new component, add a new entry to the `autoload` l
 
 ```php
 'autoload' => [
-    'helpers.php',
-    'Structure/posttypes.php',
-    'Structure/taxonomies.php',
+    // (...)
     'Structure/settings.php', // <-- your new component
-    'Setup/actions.php',
-    'Setup/filters.php',
-    'Setup/supports.php',
-    'Setup/navs.php',
-    'Setup/sidebars.php',
-    'Setup/widgets.php',
-    'Setup/shortcodes.php',
-    'Setup/thumbnails.php',
-    'Setup/services.php',
-    'Http/assets.php',
-    'Http/ajaxes.php',
+    // (...)
 ]
 ```

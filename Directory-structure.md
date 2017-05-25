@@ -1,7 +1,7 @@
 This starter theme introduces "easy to follow" folder structure, which enforces to divide your theme logic into separate files. For quick overview take a look at the structure tree bellow.
 
 ```
-themes                              # — Root of your theme
+theme                               # — Root of your theme
     ├── app/                        # — Theme application logic
     │   ├── Http/                   # — Http layer of theme
     │   │   ├── ajaxes.php          # — Theme ajaxes endpoints

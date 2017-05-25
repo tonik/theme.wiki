@@ -1,6 +1,10 @@
 It is better to make your theme multilanguage ready. To help you with that starter comes preconfigured and ready for translating.
 
-Your translation `.po` and `.mo` files should be stored in `resources/languages` directory. Translations are loaded by `load_textdomain()` function inside `app/Setup/support.php` component.
+Your translation `.po` and `.mo` files should be stored in `resources/languages` directory. 
+
+## Configuration
+
+Translations are loaded by `load_textdomain()` function inside `app/Setup/support.php` component.
 
 Project textdomain string can be configured inside `config/app.php` file with `textdomain` option. 
 

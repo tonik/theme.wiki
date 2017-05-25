@@ -6,11 +6,9 @@
 
 # Basics
 - [Directory structure](//github.com/tonik/tonik/wiki/Directory-structure)
-- [Using service container](//github.com/tonik/tonik/wiki/Using-service-container)
 - [Creating templates](//github.com/tonik/tonik/wiki/Creating-templates)
 - [Autoloading components](//github.com/tonik/tonik/wiki/Autoloading-components)
 - [Helper functions](//github.com/tonik/tonik/wiki/Helper-functions)
-- [Handling translations](//github.com/tonik/tonik/wiki/Handling-translations)
 
 ### Http
 - [Registering stylesheets and scripts](//github.com/tonik/tonik/wiki/Registering-stylesheets-and-scripts)
@@ -20,6 +18,8 @@
 - [Theme actions](//github.com/tonik/tonik/wiki/Theme-actions)
 - [Theme filters](//github.com/tonik/tonik/wiki/Theme-filters)
 - [Adding theme supports](//github.com/tonik/tonik/wiki/Adding-theme-supports)
+- [Handling translations](//github.com/tonik/tonik/wiki/Handling-translations)
+- [Using service container](//github.com/tonik/tonik/wiki/Using-service-container)
 
 ### Structure
 - [Registering cutom post types](//github.com/tonik/tonik/wiki/Registering-cutom-post-types)

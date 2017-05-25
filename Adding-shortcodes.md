@@ -1,4 +1,4 @@
-Shortcodes allow you to easily embed a dynamic content into the body of a page or post in the form of a simple string. You should register your custom shortcodes in `app/Setup/shortcodes.php` with `add_shortcode` function.
+Shortcodes allow you to easily embed a dynamic content into the body of a page or post as a simple string. You should register your custom shortcodes in `app/Setup/shortcodes.php` with `add_shortcode` function.
 
 Start with determining the structure of your custom shortcode.
 
@@ -21,7 +21,7 @@ add_shortcode('shortcode', 'App\Theme\Setup\render_shortcode');
 
 ### Rendering button with `template()` helper function
 
-You may use `template()` function to render markup of elements. It is a great way to maintain separation of presentation logic from business logic.
+You may use `template()` function to render markup of elements. It is a great way to maintain separation of presentation logic and business logic.
 
 Your handler function needs to return a string instead of outputting. We can achieve this by starting output buffer before using `template` function and returning content of the buffer from the handler. 
 

@@ -4,7 +4,7 @@ Separation of visual layer and application logic was always a problem while deve
 
 ## Configuration
 
-By default template files are stored inside `resources/templates` directory. You can control it inside `config/app.php` file (a `directories.templates` property).
+By default template files are stored inside `resources/templates` directory. You can control it inside `config/app.php` file with `directories.templates` option.
 
 ```php
 'directories' => [
@@ -12,7 +12,7 @@ By default template files are stored inside `resources/templates` directory. You
 ]
 ```
 
-You may also customize files extension. By default, it is `.tpl.php`, however feel free to change it as you like in configuration file (a `templates.extension` option).
+You may also customize files extension. By default, it is `.tpl.php`, however feel free to change it as you like in configuration file with `templates.extension` option.
 
 ```php
 'templates' => [

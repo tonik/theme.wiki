@@ -1,8 +1,10 @@
 Filters can change an output or behavior of different parts of your theme or WordPress. They should be defined inside `app/Setup/filters.php` file.
 
-Inside you can see a standard example of modifying the length of excerpt.
+Inside you can see a standard example of modifying the length of the excerpt.
 
 ```php
+namespace App\Theme\Setup;
+
 function modify_excerpt_length()
 {
     return 60;
@@ -27,6 +29,8 @@ Controlling sidebar visibility is a great use case for custom filters. Let's sta
 Create a filter which hides the sidebar on a page with 404 error view.
 
 ```php
+namespace App\Theme\Setup;
+
 function display_sidebar($status)
 {
     $conditions = [is_404(), is_page()];

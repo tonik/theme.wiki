@@ -35,7 +35,7 @@ $autoloader->load();
 
 ### Getting relative path of autoloaded component
 
-Gets path of specified component relatively to the project `app` directory.
+Gets path of a specified component relatively to the project `app` directory.
 
 ```php
 $autoloader->getRelativePath('Http/assets.php');

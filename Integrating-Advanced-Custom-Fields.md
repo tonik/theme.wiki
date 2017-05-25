@@ -24,10 +24,10 @@ if(function_exists('acf_add_options_page')) {
 
 ```php
 'autoload' => [
-    // (...)
+    //...
 
     'Structure/ACF/settings.php',
 
-    // (...)
+    //...
 ],
 ```

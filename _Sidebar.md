@@ -22,8 +22,8 @@
 - [Using service container](//github.com/tonik/tonik/wiki/Using-service-container)
 
 ### Structure
-- [Registering custom post types](//github.com/tonik/tonik/wiki/Registering-cutom-post-types)
-- [Registering custom taxonomies](//github.com/tonik/tonik/wiki/Registering-cutom-taxonomies)
+- [Registering custom post types](//github.com/tonik/tonik/wiki/Registering-custom-post-types)
+- [Registering custom taxonomies](//github.com/tonik/tonik/wiki/Registering-custom-taxonomies)
 - [Adding menus and navigations](//github.com/tonik/tonik/wiki/Adding-menus-and-navigations)
 - [Adding thumbnails sizes](//github.com/tonik/tonik/wiki/Adding-thumbnails-sizes)
 - [Registering sidebars](//github.com/tonik/tonik/wiki/Registering-sidebars)

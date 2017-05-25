@@ -17,17 +17,17 @@
 - [Defining ajax responses](//github.com/tonik/tonik/wiki/Defining-ajax-responses)
 
 ### Setup
-- [Adding menus and navigations](//github.com/tonik/tonik/wiki/Adding-menus-and-navigations)
 - [Theme actions](//github.com/tonik/tonik/wiki/Theme-actions)
 - [Theme filters](//github.com/tonik/tonik/wiki/Theme-filters)
 - [Adding theme supports](//github.com/tonik/tonik/wiki/Adding-theme-supports)
-- [Adding thumbnails sizes](//github.com/tonik/tonik/wiki/Adding-thumbnails-sizes)
-- [Registering sidebars](//github.com/tonik/tonik/wiki/Registering-sidebars)
-- [Adding shortcodes](//github.com/tonik/tonik/wiki/Adding-shortcodes)
 
 ### Structure
 - [Registering cutom post types](//github.com/tonik/tonik/wiki/Registering-cutom-post-types)
 - [Registering cutom taxonomies](//github.com/tonik/tonik/wiki/Registering-cutom-taxonomies)
+- [Adding menus and navigations](//github.com/tonik/tonik/wiki/Adding-menus-and-navigations)
+- [Adding thumbnails sizes](//github.com/tonik/tonik/wiki/Adding-thumbnails-sizes)
+- [Registering sidebars](//github.com/tonik/tonik/wiki/Registering-sidebars)
+- [Adding shortcodes](//github.com/tonik/tonik/wiki/Adding-shortcodes)
 
 # Extending
 - [Integrating Advanced Custom Fields](//github.com/tonik/tonik/wiki/Integrating-Advanced-Custom-Fields)

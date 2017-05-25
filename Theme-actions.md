@@ -16,7 +16,7 @@ add_action('wp_footer', 'App\Theme\Setup\render_text');
 
 ### Rendering template partials with actions
 
-Start with making `single.tpl.php` post template with side content, but instead of the sidebar body, execute custom `theme/single/sidebar` action. You will later hook to that action to render actual sidebar.
+Start with making a `single.tpl.php` post template with side content, but instead of the sidebar body, execute custom `theme/single/sidebar` action. You will later hook to that action in order to render actual sidebar.
 
 ```html
 <!-- @ resources/templates/single.tpl.php -->
@@ -26,7 +26,7 @@ Start with making `single.tpl.php` post template with side content, but instead 
 </aside>
 ```
 
-Next, create the `sidebar.tpl.php` where you output specified sidebar with `dynamic_sidebar` function.
+Next, create the `sidebar.tpl.php` where you will output specified sidebar with `dynamic_sidebar` function.
 
 ```html
 <!-- @ resources/templates/partials/sidebar.tpl.php -->

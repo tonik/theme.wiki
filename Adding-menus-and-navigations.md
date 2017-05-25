@@ -3,18 +3,34 @@ Navigations allow for creating easily customizable menus areas, which can be man
 By default, starter registers the "Primary" navigation. 
 
 ```php
-register_nav_menus([
-    'primary' => __('Primary', config('textdomain')),
-]);
+namespace App\Theme\Setup;
+
+use function App\Theme\config;
+
+function register_navigation_areas()
+{
+    register_nav_menus([
+        'primary' => __('Primary', config('textdomain')),
+    ]);
+}
+add_action('after_setup_theme', 'App\Theme\Setup\register_navigation_areas');
 ```
 
 Add new entries to the array in order to register additional navigations. Assist yourself by using `config()` function to localize menu titles.
 
 ```php
-register_nav_menus([
-    'primary' => __('Primary', config('textdomain')),
-    'secondary' => __('Secondary', config('textdomain')),
-]);
+namespace App\Theme\Setup;
+
+use function App\Theme\config;
+
+function register_navigation_areas()
+{
+    register_nav_menus([
+        'primary' => __('Primary', config('textdomain')),
+        'secondary' => __('Secondary', config('textdomain')),
+    ]);
+}
+add_action('after_setup_theme', 'App\Theme\Setup\register_navigation_areas');
 ```
 
 ## Usage

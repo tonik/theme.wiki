@@ -9,14 +9,14 @@ Start with determining the structure of your custom shortcode.
 Next, register shortcode handler function.
 
 ```php
-namespace App\Theme\Setup;
+namespace App\Theme\Structure;
 
 function render_shortcode($atts, $content)
 {
     // $atts: ['attr' => 'attribute']
     // $content: 'Content'
 }
-add_shortcode('shortcode', 'App\Theme\Setup\render_shortcode');
+add_shortcode('shortcode', 'App\Theme\Structure\render_shortcode');
 ```
 
 ## Examples
@@ -28,7 +28,7 @@ You may use `template()` function to render markup of elements. It is a great wa
 Your handler function needs to return a string instead of outputting. We can achieve this by starting output buffer before using `template` function and returning content of the buffer from the handler. 
 
 ```php
-namespace App\Theme\Setup;
+namespace App\Theme\Structure;
 
 function render_button_shortcode($atts, $content)
 {
@@ -42,5 +42,5 @@ function render_button_shortcode($atts, $content)
 
     return ob_get_clean();
 }
-add_shortcode('button', 'App\Theme\Setup\render_button_shortcode');
+add_shortcode('button', 'App\Theme\Structure\render_button_shortcode');
 ```

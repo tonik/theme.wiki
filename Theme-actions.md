@@ -56,6 +56,8 @@ Finally, hook to previously created action inside `single.tpl.php` and output si
 ```php
 // @ app/Setup/actions.php
 
+namespace App\Theme\Setup;
+
 function render_sidebar()
 {
     get_sidebar();

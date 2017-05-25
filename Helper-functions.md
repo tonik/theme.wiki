@@ -40,7 +40,7 @@ theme('config', ['key' => 'value']);
 
 Alias function for resolving theme configuration defined in `config/app.php` file.
 
-The 'argumentless' call will give you an instance of `Tonik\Gin\Foundation\Config` class which implement the `ArrayAccess` interface, so you can iterate on it like on a standard array. Learn more in [Config documentation]().
+The argumentless call will give you an instance of `Tonik\Gin\Foundation\Config` class which implement the `ArrayAccess` interface, so you can iterate on it like on a standard array. Learn more in [Config documentation]().
 
 ```php
 use function App\Theme\config;

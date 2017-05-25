@@ -23,6 +23,8 @@ Starter comes with simple CLI and `tonik` command, which allows you to easily fi
 $ vendor/bin/tonik
 ```
 
+> Important! CLI requires at least PHP in version 7.1 to be installed on your machine.
+
 ## Configuration Files
 
 All of the configuration settings of a theme are stored in the `config/` directory and main `style.css` file. 

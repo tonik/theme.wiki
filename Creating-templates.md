@@ -97,3 +97,5 @@ function render_post_content()
 }
 add_action('theme/single/content', 'App\Theme\Setup\render_post_content');
 ```
+
+Nothing blocks you from hooking template rendering handler to multiple actions. This allows you to reuse various template blocks, keep logic separation and still stay DRY. Great!

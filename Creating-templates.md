@@ -10,7 +10,7 @@ By default template files are stored inside `resources/templates` directory. You
 ]
 ```
 
-You may also customize files extension. By default, it is `.tpl.php`, however feel free to change it as you like in configuration file with `templates.extension` option.
+You may also customize extension of template files. By default, it is `.tpl.php`, however feel free to change it as you like in configuration file with `templates.extension` option.
 
 ```php
 'templates' => [

@@ -64,8 +64,7 @@ The `config` directory stores all of your theme's configuration files. You will 
 
 ### `resources/`
 
-The resources directory includes your templates as well as un-compiled assets like SASS, or JavaScript. You will  
- also find here language files.
+The resources directory includes your templates as well as un-compiled assets like SASS, or JavaScript. You will also find here language files.
 
 - `assets/sass/` - Un-compiled sass styles
 - `assets/js/` - Un-compiled scripts

@@ -8,11 +8,7 @@ Translations are loaded by `load_textdomain()` function inside `app/Setup/suppor
 
 Project textdomain string can be configured inside `config/app.php` file with `textdomain` option. 
 
-## Translating Strings
-
-Inside `resources/languages` directory you will find `tonik.pot`. This is a template file for your new translation. Open it with an editor of your choice (like [Poedit](https://poedit.net/)) and translate available sentences.
-
-## Retrieving Translation Strings
+## Translation Strings
 
 When project translations are done and properly loaded you can start making your theme multilanguage ready. You can retrieve sentences from language files using the `__` gettext function.
 
@@ -27,3 +23,7 @@ use function App\Theme\config;
 
 echo __('Hello world!', config('textdomain'))
 ```
+
+## Translating Strings
+
+Inside `resources/languages` directory you will find `tonik.pot`. This is a template file for your new translation. Open it with an editor of your choice (like [Poedit](https://poedit.net/)) and translate available sentences.

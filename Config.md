@@ -58,3 +58,25 @@ $config->has('missing');      // false
 isset($config['textdomain']); // true
 isset($config['missing']);    // false
 ```
+
+## Filters
+
+#### `tonik/gin/config/get/{option}`
+
+Allows for modifying a configuration value of the specific option on getting.
+
+```php
+add_filter('tonik/gin/config/get/key', function($value) {
+    return ucfirst($value);
+});
+```
+
+#### `tonik/gin/config/set/{option}`
+
+Allows for modifying a configuration value of the specific option when setting.
+
+```php
+add_filter('tonik/gin/config/set/key', function($value) {
+    return ucfirst($value);
+});
+```

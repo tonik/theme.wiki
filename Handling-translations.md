@@ -10,7 +10,7 @@ Project textdomain string can be configured inside `config/app.php` file with `t
 
 ## Translation Strings
 
-When project translations are done and properly loaded you can start making your theme multilanguage ready. You can retrieve sentences from language files using the `__` gettext function.
+When project translations are properly loaded you can start making your theme multilanguage ready. You can retrieve sentences from language files using the `__` gettext function.
 
 ```php
 echo __('Hello world!')

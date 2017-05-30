@@ -2,7 +2,7 @@
 
 This theme follows WordPress [recommended requirements](https://wordpress.org/about/requirements/). Your server must fulfill following requirements:
 
-- At least PHP >= 5.6 (PHP >= 7.0 is recommended)
+- At least PHP >= 7.0
 - MySQL >=5.6 or MariaDB >=10.0
 - The mod_rewrite Apache module
 

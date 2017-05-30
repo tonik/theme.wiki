@@ -24,7 +24,7 @@ Of course, you have to start with creating an actual file in a proper `resources
 
 ### 2. Add assets to the builder list
 
-Provide an array of assets file paths to the `assets` list. They should be registered under a unique key name in the `assets` property.
+Provide an array of assets file paths to the `assets` list. They should be registered under a unique property key name.
 
 ```json
 "assets": {

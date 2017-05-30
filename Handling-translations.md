@@ -24,6 +24,6 @@ use function App\Theme\config;
 echo __('Hello world!', config('textdomain'))
 ```
 
-## Translating Strings
+## Translating
 
 Inside `resources/languages` directory you will find `tonik.pot`. This is a template file for your new translation. Open it with an editor of your choice (like [Poedit](https://poedit.net/)) and translate available sentences.

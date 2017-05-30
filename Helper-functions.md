@@ -50,7 +50,7 @@ $config = config();
 // $config: class Tonik\Gin\Foundation\Config(['textdomain' => 'textdomain-slug'])
 ```
 
-You can also resolve direct configuration values. Simply run `config` function with entry key as an argument.
+You can also resolve direct configuration values. Simply run `config` function with option key as an argument.
 
 ```php
 use function App\Theme\config;

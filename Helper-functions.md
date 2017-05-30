@@ -96,7 +96,7 @@ template(['partials/button', 'input'], ['title' => 'Click me']);
 
 #### `asset()`
 
-Returns an instance of `Tonik\Gin\Asset\Asset` class and gives you the ability to pull information like directory or URL of passed asset. More detailed description in [Asset documentation]().
+Returns an instance of `Tonik\Gin\Asset\Asset` class and gives you the ability to pull information like directory or URL of pulled asset. More detailed description in [Asset documentation]().
 
 ```php
 use function App\Theme\asset;

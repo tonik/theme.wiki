@@ -1,4 +1,4 @@
-Starter uses placeholder strings for various theme details and information (like name, description and project textdomain), so you can simply find and replace it with your editor.
+Starter uses special placeholder strings for various theme details and information (like name, description and project textdomain), so you can simply find and replace it with your editor.
 
 > Our CLI can fill these fields for you. More details in the next section.
 

@@ -1,4 +1,4 @@
-Actions allow you to trigger various logic at the specific moments or places when executing your application. They should be registered inside `app/Setup/actions.php` file.
+Actions allow you to trigger various logic at the specific moments and places when executing your application. They should be registered inside `app/Setup/actions.php` file.
 
 As a simple example, let's output `Hello World` to the footer.
 

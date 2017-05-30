@@ -22,7 +22,7 @@ You may also customize extension of template files. By default, it is `.tpl.php`
 
 It is recommended to use [`template()`]() helper function to render your project template files. Let's take a look at the introductory example:
 
-#### 1. Create view `.tpl.php` file inside project templates directory.
+#### 1. Create view the `.tpl.php` file inside project templates directory.
 
 ```html
 <button><?= $title ?></button>
@@ -44,7 +44,7 @@ You can expect this output:
 
 ## Examples
 
-Managing templates rendering with hooks is a great way for creating reusable and easy to maintain visual layer of your theme.
+Managing templates rendering with hooks is a great way for creating a reusable and easy to maintain visual layer of your theme.
 
 ### Rendering theme's single post view with help of hooks
 

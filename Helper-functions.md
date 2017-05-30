@@ -78,7 +78,7 @@ template('partials/button', ['title' => 'Click me']);
 // Outputs: <button>Click me</button>
 ```
 
-You can also pass an array as the first argument. This allows you to render altered variants of a specific template.
+You can also pass file path as an array. This allows you to render altered variants of a specific template.
 
 ```html
 <!-- @ resources/templates/partials/button-input.tpl.php -->

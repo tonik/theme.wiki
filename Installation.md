@@ -46,7 +46,7 @@ $ cd <theme-name>
 
 ```bash
 # Install composer dependencies.
-$ composer install -o
+$ composer install
 ```
 
 #### 2. Install front-end dependencies and builder.
